@@ -5,3 +5,15 @@
 4. The spacecraft shall demonstrate attitude determination errors less than 15 degrees.
 5. The spacecraft shall demonstrate orbit determination errors less than 50 kilometers.
 6. The spacecraft shall downlink at least one image of the Earth in at least VGA (640x480) resolution.
+
+### Level 2
+
+## Mechanical
+
+## Avionics
+
+## Simulation and GNC
+
+## Ops and Groundstation
+
+## Vision
