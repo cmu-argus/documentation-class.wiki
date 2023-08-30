@@ -1,0 +1,1 @@
+Folder for storing HAM docs.
