@@ -49,6 +49,7 @@
     * Receive telemetry, heartbeat, and command responses in lossier environment
 
 ### Vision
+#### Camera
 1. The camera system shall be optimized for capturing images between 450-700 km altitude.
 > Verification/test: Simulate the space environment and lighting conditions expected between 450-700 km altitude. Capture images and assess their clarity, focus, and overall quality.
 2. The camera system, in collaboration with the onboard ML model, shall support attitude determination with errors less than 15 degrees, orbit determination with errors less than 50 kilometers.
@@ -62,6 +63,22 @@
 6. The camera system shall be optimized for Earth observation, considering factors like focal length, sensor sensitivity, and field of view.
 > Verification/test: Simulate an Earth-like test environment, assess the camera's focal length, sensor sensitivity, and field of view. Capture images and ensure they meet the desired quality and specifications.
 
+#### ML model
+1. The machine learning model inference time shall not exceed the time of the GPU uptime, and shall account for GPU launch overhead and shall account for slack room in device degradation in the expected lifetime.
+> Verification/test: profile machine learning inference time on the corresponding GPU type.
+2. The size of the model shall fit within the given memory system.
+> Verification/test: profile size of the model
+3. The machine learning model shall output localization data in a format processible by GNC team.
+4. The system shall have a threshold for accuracy and/or other evaluation parameters
+5. The system shall have an alternative solution when output is unavailable or below the evaluation threshold
+6. The system shall have a mechanism to choose between ties output of different value
+> Verification / tests for 3-6: testable and simulate during training and testing
+7. Optional: star tracking model
 
+#### Input links / data pre-processing
+7. The system shall be able to identify earth-facing images to feed to landmark inference model.
+8. The system shall process raw input images with adjustments on exposure, brightness, sharpness etc...(when required)
+9. The system shall transmit raw input image onto the GPU
+10. The system shall control input image rate into the ML model inference, eg: if the power can support 6X (where x is int) inference, at what ratios should we feed the next set of six images for inference?
 
 
