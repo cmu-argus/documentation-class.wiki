@@ -36,17 +36,17 @@
 4. All RF transmissions will comply with CDN 2.4.2, following all US radio license agreements.
 > TODO
 5. CubeSats shall not generate or transmit a signal earlier than 45 minutes after on-orbit deployment (CDN 2.4.5).
-    * Transmit command from ground station to disable RF inhibit on the satellite
+    * Transmit command from ground station to disable RF inhibit on the satellite.
 6. Power levels and Link Budget should be sufficient for a 450-700 km altitude sun-synchronous orbit.
 > TODO
 7. Define an image-transmission protocol capable of conveying at least VGA (640x480) resolution images.
-    * Receive images with added attenuation, interference, and distortion to simulate lossier space environment
-    * Transmit images from satellite hardware to ground station
-    * Compare accuracy of received images to reference image
+    * Receive images with added attenuation, interference, and distortion to simulate lossier space environment.
+    * Transmit images from satellite hardware to ground station.
+    * Compare accuracy of received images to reference image.
 8. Define a general communication protocol for two-way operational commands, heartbeat, telemetry to and from the cubesat.
-    * Transmit commands from ground station to satellite hardware
-    * Receive telemetry, heartbeat, and command responses at ground station from satellite hardware
-    * Receive telemetry, heartbeat, and command responses in lossier environment
+    * Transmit commands from ground station to satellite hardware.
+    * Receive telemetry, heartbeat, and command responses at ground station from satellite hardware.
+    * Receive telemetry, heartbeat, and command responses in lossier environment.
 
 ### Vision
 #### Camera
