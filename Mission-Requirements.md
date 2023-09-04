@@ -54,7 +54,7 @@
 > Verification/test: Simulate the space environment and lighting conditions expected between 450-700 km altitude. Capture images and assess their clarity, focus, and overall quality.
 2. The camera system, in collaboration with the onboard ML model, shall support attitude determination with errors less than 15 degrees, orbit determination with errors less than 50 kilometers.
 > Verification/test: Use a star tracker or another high-precision attitude determination system as a reference. Use simulated imagery with known landmarks and process these images with the onboard ML model to determine the spacecraft's attitude and orbit. Compare the attitude and orbit determined by the vision system to the reference to ensure errors are within 15 degrees and 50 kilometers.
-3. The camera shall capture images with a minimum resolution of VGA (640x480).
+3. The camera shall capture images with a minimum resolution of VGA (640x480), but higher resolution is preferred (Need to check the hardware).
 > Verification/test: Capture images using the camera system and verify that the resolution is at least VGA (640x480).
 4. The camera system shall have an onboard image compression capability to reduce the downlink bandwidth requirement.
 > Verification/test: Capture multiple images in quick succession without downlinking. Ensure the system stores them without loss or corruption by then downlinking and verifying their integrity.
