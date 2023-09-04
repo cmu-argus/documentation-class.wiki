@@ -61,7 +61,7 @@
 5. The camera system shall feature a buffer or storage system to temporarily hold captured images before they are downlinked. (give flexibility in when to downlink, in case of interruptions or priorities in communication)
 > Verification/test: Capture multiple images in quick succession without downlinking. Ensure the system stores them without loss or corruption by then downlinking and verifying their integrity.
 6. The camera system shall be optimized for Earth observation, considering factors like focal length, sensor sensitivity, and field of view.
-> Verification/test: Simulate an Earth-like test environment, assess the camera's focal length, sensor sensitivity, and field of view. Capture images and ensure they meet the desired quality and specifications.
+> Verification/test: Simulate an Earth-like test environment, assess the camera's focal length, sensor sensitivity, and field of view. Capture images and ensure they meet the desired quality and specifications, compare image quality with existing Earth-image datasets at similar orbit conditions.
 
 #### ML model
 1. The machine learning model inference time shall not exceed the time of the GPU uptime, and shall account for GPU launch overhead and shall account for slack room in device degradation in the expected lifetime.
