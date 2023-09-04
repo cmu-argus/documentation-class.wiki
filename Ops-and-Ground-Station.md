@@ -28,4 +28,17 @@ Flash cards and practice exams sourced from up-to-date [question pools](http://w
 
 Schedule a session to take the exam online: [https://hamstudy.org/sessions/remote](https://hamstudy.org/sessions/remote)
 
+#Communication Protocols
+
+## Some Helpful Backgrounds to Have
+* [Communication Layers - OSI Model](https://www.networkworld.com/article/3239677/the-osi-model-explained-and-how-to-easily-remember-its-7-layers.html)
+
+## LoRa (long-range)
+A long-range, low data rate, and low power consumption scheme. LoRa PHY (physical layer) implements the technique which is a combination of CSS (chirp spread spectrum) and FSK (frequency shift keying). LoRa is expected to have high link budget (~150db).
+
+# Resources
+* [LoRa PHY](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9348094)
+
+
+
 # Datasheets
