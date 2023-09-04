@@ -52,33 +52,33 @@
 #### Camera
 1. The camera system shall be optimized for capturing images between 450-700 km altitude.
 > Verification/test: Simulate the space environment and lighting conditions expected between 450-700 km altitude. Capture images and assess their clarity, focus, and overall quality.
-2. The camera system, in collaboration with the onboard ML model, shall support attitude determination with errors less than 15 degrees, orbit determination with errors less than 50 kilometers.
+2. The camera system, in collaboration with the onboard ML model, shall support attitude determination with errors less than 15 degrees, and orbit determination with errors less than 50 kilometers.
 > Verification/test: Use a star tracker or another high-precision attitude determination system as a reference. Use simulated imagery with known landmarks and process these images with the onboard ML model to determine the spacecraft's attitude and orbit. Compare the attitude and orbit determined by the vision system to the reference to ensure errors are within 15 degrees and 50 kilometers.
 3. The camera shall capture images with a minimum resolution of VGA (640x480), but higher resolution is preferred (Need to check the hardware).
 > Verification/test: Capture images using the camera system and verify that the resolution is at least VGA (640x480).
 4. The camera system shall have an onboard image compression capability to reduce the downlink bandwidth requirement.
 > Verification/test: Capture multiple images in quick succession without downlinking. Ensure the system stores them without loss or corruption by then downlinking and verifying their integrity.
-5. The camera system shall feature a buffer or storage system to temporarily hold captured images before they are downlinked. (give flexibility in when to downlink, in case of interruptions or priorities in communication)
+5. The camera system shall feature a buffer or storage system to temporarily hold captured images before they are downlinked. (Give flexibility in when to downlink, in case of interruptions or priorities in communication)
 > Verification/test: Capture multiple images in quick succession without downlinking. Ensure the system stores them without loss or corruption by then downlinking and verifying their integrity.
 6. The camera system shall be optimized for Earth observation, considering factors like focal length, sensor sensitivity, and field of view.
-> Verification/test: Simulate an Earth-like test environment, assess the camera's focal length, sensor sensitivity, and field of view. Capture images and ensure they meet the desired quality and specifications, compare image quality with existing Earth-image datasets at similar orbit conditions.
+> Verification/test: Simulate an Earth-like test environment, and assess the camera's focal length, sensor sensitivity, and field of view. Capture images and ensure they meet the desired quality and specifications, and compare image quality with existing Earth-image datasets at similar orbit conditions.
 
 #### ML model
-1. The machine learning model inference time shall not exceed the time of the GPU uptime, and shall account for GPU launch overhead and shall account for slack room in device degradation in the expected lifetime.
+1. The machine learning model inference time shall not exceed the time of the GPU uptime, shall account for GPU launch overhead, and shall account for slack room in device degradation in the expected lifetime.
 > Verification/test: profile machine learning inference time on the corresponding GPU type.
 2. The size of the model shall fit within the given memory system.
 > Verification/test: profile size of the model
-3. The machine learning model shall output localization data in a format processible by GNC team.
+3. The machine learning model shall output localization data in a format processible by the GNC team.
 4. The system shall have a threshold for accuracy and/or other evaluation parameters
-5. The system shall have an alternative solution when output is unavailable or below the evaluation threshold
+5. The system shall have a fallback mode when output is unavailable or below the evaluation threshold
 6. The system shall have a mechanism to choose between ties output of different value
-> Verification / tests for 3-6: testable and simulate during training and testing
+> Verification/tests for 3-6: testable and simulated during training and testing
 7. Optional: star tracking model
 
-#### Input links / data pre-processing
-7. The system shall be able to identify earth-facing images to feed to landmark inference model.
-8. The system shall process raw input images with adjustments on exposure, brightness, sharpness etc...(when required)
+#### Input links/data pre-processing
+7. The system shall be able to identify earth-facing images to feed to the landmark inference model.
+8. The system shall process raw input images with adjustments on exposure, brightness, sharpness etc....(when required)
 9. The system shall transmit raw input image onto the GPU
-10. The system shall control input image rate into the ML model inference, eg: if the power can support 6X (where x is int) inference, at what ratios should we feed the next set of six images for inference?
+10. The system shall control input image rate into the ML model inference, e.g.: if the power can support 6X (where x is int) inference, at what ratios should we feed the next set of six images for inference?
 
 
