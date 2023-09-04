@@ -28,7 +28,7 @@ Flash cards and practice exams sourced from up-to-date [question pools](http://w
 
 Schedule a session to take the exam online: [https://hamstudy.org/sessions/remote](https://hamstudy.org/sessions/remote)
 
-#Communication Protocols
+# Communication Protocols
 
 ## Some Helpful Backgrounds to Have
 * [Communication Layers - OSI Model](https://www.networkworld.com/article/3239677/the-osi-model-explained-and-how-to-easily-remember-its-7-layers.html)
