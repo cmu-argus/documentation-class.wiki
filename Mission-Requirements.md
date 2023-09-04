@@ -71,7 +71,7 @@
 3. The machine learning model shall output localization data in a format processible by the GNC team.
 4. The system shall have a confidence value for the output.
 5. The system shall have a fallback mode when output is unavailable or below the evaluation threshold
-6. The system shall have a mechanism to choose between ties output of different value
+6. The system shall have a mechanism to choose between ties in output (confidence value) with different value
 > Verification/tests for 3-6: testable and simulated during training and testing
 7. Optional: star tracking model
 
