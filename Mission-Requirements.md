@@ -46,17 +46,17 @@
 ### Simulation and GNC
 #### Sensors
 1. Attitude sensor shall meet all dimension and weight specifications required to be mounted on CubeSat
-> Verification/test
+> Verification/test: Study specification sheet and cubesat documentation 
 2. Attitude sensor shall satisfy all space grade requirement related to radiation tolerance 
-> Verification/test
+> Verification/test: Verify from sensor documentation and mission requirements 
 3. Attitude sensor shall perform accurately in required temperature ranges and withstand temperature fluctuations
-> Verification/test
+> Verification/test: Verify from specification sheet and study mission requirements. Verify performance under varying temperature in test setup 
 4. Attitude sensor shall have desired level of accuracy required for cubesat operations
-> Verification/test
+> Verification/test: Develop a test bed to verify sensor performance and accuracy 
 5. Attitude sensor shall minimize power consumption and meet power budget of on board avionics
-> Verification/test 
+> Verification/test: Operate the sensor for long duration and monitor power consumption  
 6. Attitude sensor shall have an update rate that is fast enough to have desired estimator performance
-> Verification/test   
+> Verification/test: Verify and monitor performance on test bed    
 
 
 #### Actuators
