@@ -35,9 +35,8 @@
 > Verification/test: place the satellite in an environment in various temperature and radiation levels to verify the functionality of the satellite
 8. Satellite shall be able to monitor code execution and reset if identify crashes.
 > Verification/test: Install watchdog timers for all the components and verify that they can identify crashes and reset that component.
-9. Satellite shall have a communication system that is able to send and receive information from and to the ground station.
-System shall possess the capability to receive commands from the ground station and send back telemetry, heartbeat and responses to commands back to the ground station
-System shall be able to send VGA (640x480) resolution images back to the ground station
+9. Satellite shall have a communication system that is able to send and receive information from and to the ground station. 
+> System shall possess the capability to receive commands from the ground station and send back telemetry, heartbeat and responses to commands back to the ground station. System shall be able to send VGA (640x480) resolution images back to the ground station
 > Verification/test: Attenuate transceiver power to simulate the distance and make sure the radio module onboard works as specified in the datasheet.
 10. Requirement
 > Verification/test
