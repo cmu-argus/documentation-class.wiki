@@ -22,6 +22,19 @@
 
 ### Simulation and GNC
 #### Sensors
+1.Attitude sensor shall meet all dimension and weight specifications required to be mounted on CubeSat
+>Verification/test
+2.Attitude sensor shall satisfy all space grade requirement related to radiation tolerance 
+>Verification/test
+3.Attitude sensor shall perform accurately in required temperature ranges and withstand temperature fluctuations
+>Verification/test
+4.Attitude sensor shall have desired level of accuracy required for cubesat operations
+>Verification/test
+5.Attitude sensor shall minimize power consumption and meet power budget of on board avionics
+>Verification/test 
+6.Attitude sensor shall have an update rate that is fast enough to have desired estimator performance
+>Verification/test   
+
 
 #### Actuators
 
