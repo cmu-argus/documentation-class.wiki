@@ -30,12 +30,13 @@
 
 #### Attitude Estimation Algorithm
 1. The estimator shall provide updates at a frequency required by the controller
-> Verification/test
+> Verification/test: 
 
 2. The estimator shall localize with minimal error compared to ground truth on simulation.
 > Verification/test
 
 3. The estimator works consistently with the hardware and that the system is able to detect its orientation with an accuracy suitable for CubeSat applications.
+> Verification/test: 
 
 
 ### Ops and Groundstation
