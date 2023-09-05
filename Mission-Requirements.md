@@ -37,6 +37,19 @@
 
 
 #### Actuators
+1. The attitude actuator shall have sufficient torque to control the CubeSat.
+> Verification/test  
+2. The attitude actuator shall have enough range to orient CubeSat as required.
+> Verification/test  
+3. The attitude actuator shall be compact and lightweight to fit easily on CubeSat.
+> Verification/test  
+4. The attitude actuator to be capable of operating within the defined power budget of CubeSat.
+> Verification/test  
+5. The attitude actuator shall meet the required radiation tolerance for space-grade applications.
+> Verification/test
+
+
+
 
 #### Attitude Control Algorithm
 1. The control algorithm shall be capable of meeting the desired pointing accuracy.
