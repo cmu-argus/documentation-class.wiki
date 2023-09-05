@@ -23,8 +23,10 @@
 > There will be a visual test to see the output of the camera
 3. Satellite shall have and be able to utilize magnetic torque coils for detumbling and stabilization
 > Possible Test Method: The PCB containing the coil will be suspended in air, and the magnetic torque will be tested to see if it can be stabilized. (More Research is needed for this test)
-4. Requirement
-> Verification/test
+4. Embedded systems shall provide an interface to control the cameras and magnetic torque coils, as well as read sensors.
+> Get readings from all sensors and test for accuracy.
+> Send signals to take pictures on cameras, getting an image back.
+> Send signal to torque coils.
 5. Satellite shall have solar panels to generate power for the all of the satellite’s components. The satellite must source more power than is expended on average for each complete orbit. The satellite must have solar panels on each face to generate power in any orientation.
 > Verification/test: place the satellite solar panels in the sun and ensure that we are sourcing expected power based on the panel’s datasheet.
 6. Requirement
