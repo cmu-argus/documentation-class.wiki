@@ -24,21 +24,19 @@
 3. Satellite shall have and be able to utilize magnetic torque coils for detumbling and stabilization
 > Possible Test Method: The PCB containing the coil will be suspended in air, and the magnetic torque will be tested to see if it can be stabilized. (More Research is needed for this test)
 4. Embedded systems shall provide an interface to control the cameras and magnetic torque coils, as well as read sensors.
-> Get readings from all sensors and test for accuracy.
+> Get readings from all sensors.
 > Send signals to take pictures on cameras, getting an image back.
 > Send signal to torque coils.
 5. Satellite shall have solar panels to generate power for the all of the satellite’s components. The satellite must source more power than is expended on average for each complete orbit. The satellite must have solar panels on each face to generate power in any orientation.
 > Verification/test: place the satellite solar panels in the sun and ensure that we are sourcing expected power based on the panel’s datasheet.
 6. Requirement
 > Verification/test
-7. The satellite shall work functionally and supply designed power to the satellite within a temperature range and radiation range.
-> Verification/test: place the satellite in an environment in various temperature and radiation levels to verify the functionality of the satellite
+7. Requirement
+> Verification/test
 8. Requirement
 > Verification/test
-9. Satellite shall have a communication system that is able to send and receive information from and to the ground station.
-> System shall possess the capability to receive commands from the ground station and send back telemetry, heartbeat and responses to commands back to the ground station
-> System shall be able to send VGA (640x480) resolution images back to the ground station
-> Verification/test: Attenuate transceiver power to simulate the distance and make sure the radio module onboard works as specified in the datasheet.
+9. Requirement
+> Verification/test
 10. Requirement
 > Verification/test
 11. Requirement
