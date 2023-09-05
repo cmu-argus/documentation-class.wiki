@@ -15,8 +15,8 @@
 > Verification/test
 
 ### Avionics
-1. Requirement
-> Verification/test
+1. Satellite shall have an IMU for collecting data on linear acceleration, angular velocity, and earth’s magnetic field
+> Verification/test: System shall be able to collect data from gyroscope, accelerometer, and magnetometer built into the IMU
 2. Requirement
 > Verification/test
 
