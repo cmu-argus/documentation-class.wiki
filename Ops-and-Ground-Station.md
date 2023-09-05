@@ -1,7 +1,7 @@
 Folder for Ops Documentation
 
 
-# HAM Docs
+# HAM Resources
 
 ## Technician Class Study Guide:
 [hamexam.org](https://hamexam.org/)
