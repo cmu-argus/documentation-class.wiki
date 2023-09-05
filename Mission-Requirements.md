@@ -39,7 +39,7 @@
 #### Actuators
 
 #### Attitude Control Algorithm
-1. The control algorithm shall be capable of controlling the cubesat to the desired attitude determination accuracy.
+1. The control algorithm shall be capable of meeting the desired pointing accuracy.
 > Verification/test
 2. The control algorithm shall stabilize tumbling within the predetermined, acceptable max duration(Value TBD).
 > Verification/test
