@@ -22,21 +22,25 @@
 
 ### Simulation and GNC
 #### Sensors
-1. Attitude sensor shall meet all dimension and weight specifications required to be mounted on CubeSat
->Veri
+
 #### Actuators
 
 #### Attitude Control Algorithm
+1. The control algorithm shall be capable of controlling the cubesat to the desired attitude determination accuracy.
+> Verification/test
+2. The control algorithm shall stabilize tumbling within the predetermined, acceptable max duration(Value TBD).
+> Verification/test
+3. The control algorithm shall execute at a frequency equalling 5 x Nyquist sampling rate (Value TBD)
+> Verification/test
 
 #### Attitude Estimation Algorithm
 1. The estimator shall provide updates at a frequency required by the controller
-> Verification/test: 
+> Verification/test
 
 2. The estimator shall localize with minimal error compared to ground truth on simulation.
 > Verification/test
 
 3. The estimator works consistently with the hardware and that the system is able to detect its orientation with an accuracy suitable for CubeSat applications.
-> Verification/test: 
 
 
 ### Ops and Groundstation
