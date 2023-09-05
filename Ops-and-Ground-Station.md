@@ -35,11 +35,13 @@ Flash cards and practice exams sourced from up-to-date [question pools](http://w
 Schedule a session to take the exam online: [https://hamstudy.org/sessions/remote](https://hamstudy.org/sessions/remote)
 
 
+
 ## CMU HAM Activities:
 
 [Carnegie Tech Radio Club](https://www.andrew.cmu.edu/user/ar99/index.html)
 
 [18-059: Introduction to Amateur Radio](https://courses.ece.cmu.edu/18059)
+
 
 
 # Communication Protocols
