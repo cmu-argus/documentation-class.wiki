@@ -17,10 +17,12 @@
 ### Avionics
 1. Satellite shall have an IMU for collecting data on linear acceleration, angular velocity, and earth’s magnetic field. System can collect data from the gyroscope, accelerometer, and magnetometer built into the IMU.
 > Verification/test: Write a test script to collect data from IMU and write to serial, and verify output data is valid for changes in orientation and acceleration.
-2. Requirement
-> Verification/test
-3. Requirement
-> Verification/test
+2. Satellite shall have the hardware and software capabilities to power and use 6 cameras (one on each face) to capture and analyze images of the Earth
+> Camera(s) must be able to take pictures and must have some view of the Earth and/or space
+> Cameras should adhere to the assigned power budget
+> There will be a visual test to see the output of the camera
+3. Satellite shall have and be able to utilize magnetic torque coils for detumbling and stabilization
+> Possible Test Method: The PCB containing the coil will be suspended in air, and the magnetic torque will be tested to see if it can be stabilized. (More Research is needed for this test)
 4. Requirement
 > Verification/test
 5. Requirement
