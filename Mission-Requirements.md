@@ -21,10 +21,21 @@
 > Verification/test
 
 ### Simulation and GNC
-1. Requirement
+#### Sensors
+
+#### Actuators
+
+#### Attitude Control Algorithm
+
+#### Attitude Estimation Algorithm
+1. The estimator shall provide updates at a frequency required by the controller
 > Verification/test
-2. Requirement
+
+2. The estimator shall localize with minimal error compared to ground truth on simulation.
 > Verification/test
+
+3. The estimator works consistently with the hardware and that the system is able to detect its orientation with an accuracy suitable for CubeSat applications.
+
 
 ### Ops and Groundstation
 1. Satellite should comply with CDS 2.3.7, requiring 3 independent RF inhibits prohibiting inadvertent RF transmission.
