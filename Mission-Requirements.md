@@ -25,8 +25,8 @@
 > Possible Test Method: The PCB containing the coil will be suspended in air, and the magnetic torque will be tested to see if it can be stabilized. (More Research is needed for this test)
 4. Requirement
 > Verification/test
-5. Requirement
-> Verification/test
+5. Satellite shall have solar panels to generate power for the all of the satellite’s components. The satellite must source more power than is expended on average for each complete orbit. The satellite must have solar panels on each face to generate power in any orientation.
+> Verification/test: place the satellite solar panels in the sun and ensure that we are sourcing expected power based on the panel’s datasheet.
 6. Requirement
 > Verification/test
 7. Requirement
