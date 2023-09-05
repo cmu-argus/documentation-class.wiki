@@ -39,6 +39,7 @@ A long-range, low data rate, and low power consumption scheme. LoRa PHY (physica
 # Resources
 * [LoRa PHY](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9348094)
 
-# Common Ground Station Commands
+# PyCubed Firmware/Software Quick Start Guides
+* [PyCubed Quick Start](https://pycubed.org/Software-Firmware-4c5671853de648d6adceedceaa088a81)
 
 # Datasheets
