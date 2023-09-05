@@ -22,7 +22,8 @@
 
 ### Simulation and GNC
 #### Sensors
-
+1. Attitude sensor shall meet all dimension and weight specifications required to be mounted on CubeSat
+>Veri
 #### Actuators
 
 #### Attitude Control Algorithm
