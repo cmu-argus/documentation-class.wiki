@@ -217,7 +217,8 @@ HIL testing
    - when the hardware failed
 6. The system shall have a mechanism to choose between ties in output (confidence value) with different value
 > Verification/tests for 3-6: testable and simulated during training and testing
-7. The system shall output landmark classification from input image
+7. The system shall output landmark classification result from input image
+> Verification/tests: pipe sample output to GNC team to verify the format of the output.
 8. Optional: star tracking model
 9. Optional: BRDF model
 > Verification/test: Integrate BRDF model of Earth as a preprocessing step.
