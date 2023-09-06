@@ -9,9 +9,21 @@
 ## Level 2
 
 ### Mechanical
-1. Requirement
+1. The CubeSat shall utilize passive methods for temperature regulation and control of all on board components.
+> Verification/test: Simulate a steady environment of the orbit our CubeSat will encounter to initially validate the design is passively cold biased. Perform a steady state Thermal Vacuum test at these same levels to ensure the CubeSat is passively cold biased.
+2. The CubeSat shall employ and utilize known techniques and materials for temperature control from NASA SOA Small Spacecraft Technology 7.0 Thermal Control and CDS 2.2.12.
+> Verification/test: Verify and select only tested/approved aerospace grade materials and techniques from the following specifications.
+3. The CubeSat shall maintain operating temperatures for all on board components including but not restricted to PCB’s, solar panels, transmitters, cameras, GPU, actuators, sensors, and batteries.
+> Verification/test: The system will first be simulated through all stages of the mission using Thermal Desktop to thermally validate the design. Transient and steady state TVAC tests at these same levels will then be completed to ensure all components stay within operating limits during the entire duration of the mission. These results will then be cross checked against our initial Thermal Desktop simulations to further validate the design.
+4. Antenna deployment shall comply with CDS 2.4.4 and deploy at a minimum 30 minutes after dispenser ejection.
+> Verification/test: Antenna deployment will be verified across a variety of 3D printed models and flight units. A flight unit will be subjected to simulated mission operations to test the deployable under critical conditions. The precise control of the antenna’s deployment under these conditions will verify the deployable’s compliance with CDS 2.4.4.
+5. The CubeSat shall comply with CDS 2.3.8 and have at least three independent inhibits to prohibit the inadvertent release of any deployable structures.
+> Verification/test:Mission operations should be simulated to test redundancy of the inhibitory devices. A signal should be sent to operate the deployables with one of the independent inhibitory devices active to ensure no release is caused. This should be completed with each device to ensure their individual effectiveness. Finally a full scale test should be performed with all 3 inhibitory devices active.
+6. All CubeSat deployables' likelihood of failure shall be six sigma, ensuring consistent and dependable deployments during operation.
+> Verification/test: Simulated mission operations should be utilized to robustly test the effectiveness of the deployables. An effectiveness test should be performed to ensure the deployables operate at a verified confidence level. A predetermined amount of full scale flight like deployables should be developed and actuated. The success rate of each unit’s deployables should then be statistically analyzed to ensure they are operating within the required sigma level.  
+7. Requirement
 > Verification/test
-2. Requirement
+8. Requirement
 > Verification/test
 
 ### Avionics
