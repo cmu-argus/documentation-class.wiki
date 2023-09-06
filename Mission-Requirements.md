@@ -105,9 +105,10 @@
 #### Attitude Control Algorithm
 1. The control algorithm shall be capable of meeting the mission pointing requirements.
 > Verification/test
-2. The control algorithm shall stabilize tumbling within the predetermined, acceptable max duration(Value TBD).
+2. The control algorithm shall have several attitude control modes with carefully designed mode transition strategies to ensure safe and stable satellite operation.
+3. The control algorithm shall stabilize tumbling within the predetermined, acceptable max duration(Value TBD).
 > Verification/test
-3. The control algorithm shall execute at a frequency equalling 5 x Nyquist sampling rate (Value TBD)
+4. The control algorithm shall execute at a frequency equalling 5 x Nyquist sampling rate (Value TBD)
 > Verification/test
 
 #### Attitude Estimation Algorithm
