@@ -107,26 +107,27 @@
 
 
 ### Ops and Groundstation
-1. Satellite should comply with CDS 2.3.7, requiring 3 independent RF inhibits prohibiting inadvertent RF transmission.
-> Verification/test
-2. Stowed antenna should comply with CDS 2.2.1.1, fitting within the 10cm space allotment.
-> Verification/test
-3. All Ops operators will obtain proper licensing to transmit on needed frequencies (CDN 2.4.1).
-    * All ops team members need at least a HAM radio technician license.
-4. All RF transmissions will comply with CDN 2.4.2, following all US radio license agreements.
-> TODO
-5. CubeSats shall not generate or transmit a signal earlier than 45 minutes after on-orbit deployment (CDN 2.4.5).
-    * Transmit command from ground station to disable RF inhibit on the satellite.
-6. Power levels and Link Budget should be sufficient for a 450-700 km altitude sun-synchronous orbit.
-> TODO
-7. Define an image-transmission protocol capable of conveying at least VGA (640x480) resolution images.
-    * Receive images with added attenuation, interference, and distortion to simulate lossier space environment.
-    * Transmit images from satellite hardware to ground station.
-    * Compare accuracy of received images to reference image.
-8. Define a general communication protocol for two-way operational commands, heartbeat, telemetry to and from the cubesat.
-    * Transmit commands from ground station to satellite hardware.
-    * Receive telemetry, heartbeat, and command responses at ground station from satellite hardware.
-    * Receive telemetry, heartbeat, and command responses in lossier environment.
+
+1.1  All RF transmissions will comply with CDS 2.4.2, following all US radio license agreements.
+1.2  CubeSat shall comply with CDS 2.4.6 ensuring that private entities (non-U.S. Government) under the jurisdiction or control of the United States who propose to operate a remote sensing space system (satellite), such as a visual imager, may need to have a remote sensing license as required by U.S. law.
+1.3  All Ops operators will obtain proper licensing to transmit on needed frequencies  as per CDS 2.4.1.
+1.4  CubeSat radio operators will align with the IARU to coordinate radio frequencies of operation as per CDS 2.4.1.1.
+1.5  Satellite should comply with CDS 2.3.7, requiring 3 independent RF inhibits prohibiting inadvertent RF transmission.
+1.6  CubeSats shall not generate or transmit a signal earlier than 45 minutes after on-orbit deployment as per CDS 2.4.5.
+1.7  Per CDS 2.3.2.4, if the CubeSat deployment switch toggles from the actuated state and back, the satellite shall reset to a pre-launch state, including reset of transmission and deployable timers.
+1.8 Effective radio transmissions shall be achievable within battery size limits as referred to in CDS 2.1.5.
+1.9  Stowed antenna should comply with CDS 2.2.1.1, fitting within the 10cm space allotment.
+1.10  Per CDS 2.2.4, deployables shall be constrained by the CubeSat, not the dispenser.
+1.11 Per CDS 2.1.1, all parts shall remain attached to the CubeSats during launch, ejection and operation.
+1.12  Per CDS 2.4.4, all deployables such as booms, antennas, and solar panels shall wait to deploy a minimum of 30 minutes after the CubeSat's deployment switch(es) are activated during dispenser ejection.
+1.13  Per CDS 2.1.7.1 CubeSats materials shall have a Total Mass Loss (TML) of less than or equal to 1.0 %.
+1.14  All CubeSat communications systems shall pass the vibration, shock, thermal, and visual inspection tests as outlined in section 3 of the CDS, or in GSFC-STD-7000A and SMC-S-016, or in the specifications provided by the launch provider.
+
+2.1  Power levels and Link Budget should be sufficient for a 450-700 km altitude sun-synchronous orbit.
+
+6.1  An image transmission protocol capable of conveying at least VGA (640x480) resolution images would be defined.
+6.2 A general communication protocol would be defined for two-way operational commands, heartbeat, telemetry to and from the CubeSat.
+
 
 ### Vision
 #### Camera
