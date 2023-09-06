@@ -83,7 +83,7 @@
 > Based on the specification manual searched online, the one larger actuator solution has an average power of 336 mW under 2000 rpm and a peak power of 16.5 W under maximum torque (https://www.cubesatshop.com/product/gen-2-cubewheel-cw00162/). The three smaller actuator solution has an average power of 150 mW under 2000 rpm and a peak power of 580 mW under maximum torque (https://www.cubesatshop.com/product/gen-2-cubewheel-cw0017/). Both under supply voltage range from 6.4V to 16.8V.
 
 5. The attitude actuator shall meet the required radiation tolerance for space-grade applications.
-> Verification/test
+> "Calculations show that the GCR dose rate varied from a low of 40 μGy/day during the last solar maximum (1989-1990) to high of 145 μGy/day during the current solar minimum (1995-1996)." (Gautam D. Badhwar. "The Radiation Environment in Low-Earth Orbit" Radiation Research, Vol. 148, No. 5, Supplement: Space Radiation Damage and Biodosimetry. https://www-jstor-org.cmu.idm.oclc.org/journal/radirese (Nov., 1997)) We can send our electronic parts to one of the radiation labs and check their tolerance.
 
 
 
