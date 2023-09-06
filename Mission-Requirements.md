@@ -71,7 +71,8 @@
 
 #### Actuators
 1. The attitude actuator shall have sufficient torque to control the CubeSat.
-> For a 1U CubeSat with a weight of 2kg (evenly weighted everywhere), spin around its center axis at 4 rad/s. The required torque to counteract the spin would be 0.00132Nm if the operation wants to be done in 10s. We can build a testing bench for this part ("fancy" testing bench: https://www.youtube.com/watch?v=LmZ5PlDWf9w; simple testing bench:https://www.youtube.com/shorts/u4YDP2gCJ14).
+> For a 1U CubeSat with a weight of 2kg (evenly weighted everywhere), spin around its center axis at 4 rad/s. The required torque to counteract the spin would be 0.00132Nm if the operation wants to be done in 10s (calculation shown in GNC Simulation wiki page). We can build a testing bench for this part ("fancy" testing bench: https://www.youtube.com/watch?v=LmZ5PlDWf9w; simple testing bench:https://www.youtube.com/shorts/u4YDP2gCJ14).
+
 2. The attitude actuator shall have enough range to orient CubeSat as required.
 > The one larger actuator solution requires a dimension of 46*24*46 (W*H*L in mm) (https://www.cubesatshop.com/product/gen-2-cubewheel-cw00162/), and this actuator will be put on the rotation axis of the satellite to counter spin the satellite. Each actuator in the three smaller actuator solutions has a dimension of 28*26*28 (W*H*L in mm) (https://www.cubesatshop.com/product/gen-2-cubewheel-cw0017/). The three actuators will be put on three adjacent surfaces of the satellite.
 
