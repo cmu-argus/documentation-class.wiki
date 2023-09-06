@@ -109,11 +109,20 @@
 #### Attitude Control Algorithm
 1. The control algorithm shall be capable of meeting the mission pointing requirements.
 > Verification/test
+SIL testing-Evaluate scenarios for all control modes and ensure that the control algorithm is able to meet the objectives.
+HIL testing-Attitude control experiments on a Helmholtz Cage based test bed- a triaxial magnetic field simulator, housing a rotational stand with air bearing in its center. 
 2. The control algorithm shall have several attitude control modes with carefully designed mode transition strategies to ensure safe and stable satellite operation.
+> Verification/test
+SIL testing-Evaluate multiple scenarios in simulation for control mode transitions and validate if the behavior is safe and stable.
+HIL testing- Attitude control experiments where different modes are created: detumbling control mode, pointing control mode. Validate the behavior of the system. Check for transient behaviors.
+Regression testing
 3. The control algorithm shall stabilize tumbling within the predetermined, acceptable max duration(Value TBD).
 > Verification/test
+SIL testing: Evaluate in simulation for cubesat tumbling mode.
+HIL testing
 4. The control algorithm shall execute at a frequency equalling 5 x Nyquist sampling rate (Value TBD)
 > Verification/test
+SIL testing
 
 #### Attitude Estimation Algorithm
 1. The estimator shall provide updates at a frequency required by the controller
