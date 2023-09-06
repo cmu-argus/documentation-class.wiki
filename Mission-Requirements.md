@@ -212,21 +212,17 @@ HIL testing
 > Verification/test: profile size of the model
 3. The machine learning model shall output localization data in a format processible by the GNC team.
 4. The system shall have a confidence value for the output.
-5. The system shall have a fallback mode when output is unavailable or below the evaluation threshold
-   - When the image quality is low
-   - when the hardware failed
-6. The system shall have a mechanism to choose between ties in output (confidence value) with different value
 > Verification/tests for 3-6: testable and simulated during training and testing
-7. The system shall output landmark classification result from input image
+5. The system shall output landmark classification result from input image
 > Verification/tests: pipe sample output to GNC team to verify the format of the output.
 
 #### Input links/data pre-processing
-8. The system shall be able to identify earth-facing images to feed to the landmark inference model.
+6. The system shall be able to identify earth-facing images to feed to the landmark inference model.
 > Verification/test: software test with arbitrary sets of images to test the selection algorithm.
-9. The system shall process raw input images with adjustments on exposure, brightness, sharpness etc....(when required)
+7. The system shall process raw input images with adjustments on exposure, brightness, sharpness etc....(when required)
 > Verification/test: Simulate various different possible condition for input images. Feed into the system and test the performance of the ML model with and without filters, and test the performance of the ML model.
-10. The system shall transmit raw input image onto the GPU
+8. The system shall transmit raw input image onto the GPU
 > Verification/test: deploy the ML model on device, verify that 1) the model has access to the image on GPU, 2) the communication/launch overhead time on GPU.
-11. The system shall control input image rate into the ML model inference, e.g.: if the power can support 6X (where x is int) inference, at what ratios should we feed the next set of six images for inference?
+9. The system shall control input image rate into the ML model inference, e.g.: if the power can support 6X (where x is int) inference, at what ratios should we feed the next set of six images for inference?
 > Possible verification/test: test with different range of input rate and measure the model performance to find the best rate. The challenge is to have input images that emulate that scenario.
 
