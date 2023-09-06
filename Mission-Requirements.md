@@ -159,6 +159,8 @@
 > Verification/tests for 3-6: testable and simulated during training and testing
 7. The system shall output landmark classification from input image
 8. Optional: star tracking model
+9. Optional: BRDF model
+> Verification/test: Integrate BRDF model of Earth as a preprocessing step.
 
 #### Input links/data pre-processing
 7. The system shall be able to identify earth-facing images to feed to the landmark inference model.
