@@ -120,10 +120,7 @@ Regression testing
 > Verification/test
 SIL testing: Evaluate in simulation for cubesat tumbling mode.
 HIL testing
-4. The control algorithm shall execute at a frequency equalling 5 x Nyquist sampling rate (Value TBD)
-> Verification/test
-SIL testing
-5. All software testing shall be performed in accordance to Software Development Standard for Space Systems (SMC-S-012, Software Development for Space Systems).
+4. All software testing shall be performed in accordance to Software Development Standard for Space Systems (SMC-S-012, Software Development for Space Systems).
 
 
 #### Attitude Estimation Algorithm
