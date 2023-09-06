@@ -10,7 +10,7 @@
 
 ### Mechanical
 #### Structural
-1. The CubeSat shall fit into to the 1U bounding box of 10 x 10 x 10 cm.
+1. The CubeSat shall fit into to the 1U bounding box of 10 x 10 x 10 cm and weigh no more than 2kg.
 > Verification/Test: CAD chassis models will be obtained from a NASA-approved commercial agency, such as Pumpkin Space. Furthermore, the CubeSat Inspection and Fit-Check Procedure and 1U CubeSat Acceptance List will be used to verify the CubeSat meets the dimensional requirements outlined in Cal Poly CubeSat Laboratory CubeSat Design Specification Appendix B, Rev 14.1. Dimension requirement constraints will be verified both in CAD modeling software and with 3D printed prototypes prior to CubeSat construction.
 2. Three identical CubeSat prototypes should be built.
 > Verification/Test: These models shall be identical to the flight model and may be used for qualification testing by the Launch Provider.
@@ -41,9 +41,8 @@
 12. The CubeSat shall undergo shock testing as defined specifically by the Launch Provider.
 > Verification/test: Typically, shock testing is not required for CubeSats unless prescribed by the Launch Provider. If specified, shock testing will be performed through the use of an outside vendor with levels defined by the Launch Provider. If these metrics are not provided, the General Environmental Verification Standard (GEVS, GSFC-STD-7000A) and SMC-S-016 can be used to define testing environments and requirements. 
 #### Off-gassing
-13. Requirement
-> Verification/test:
-
+13. The CubeSat materials shall exhibit Total Mass Loss (TML) of less than or equal to 1.0% and a Collected Volatile Condensable Material (CVCM) of less than or equal to 0.1%.
+> Verification/test: A NASA-approved list of low out-gassing materials will be consulted during CubeSat construction to prevent contamination of other spacecraft during launch. Out-gassing rates will be measured during thermal vacuum testing with the thermal bakeout test. The thermal bakeout test shall measure the amount of mass desorbed and ensure that no deposits are settled on the spacecraft surface.
 
 ### Avionics
 1. Satellite shall have an IMU for collecting data on linear acceleration, angular velocity, and earth’s magnetic field. System can collect data from the gyroscope, accelerometer, and magnetometer built into the IMU.
