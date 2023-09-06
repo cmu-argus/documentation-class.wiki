@@ -109,7 +109,7 @@
 ### Ops and Groundstation
 
 1.1  All RF transmissions will comply with CDS 2.4.2, following all US radio license agreements.
-
+>
 1.2  CubeSat shall comply with CDS 2.4.6 ensuring that private entities (non-U.S. Government) under the jurisdiction or control of the United States who propose to operate a remote sensing space system (satellite), such as a visual imager, may need to have a remote sensing license as required by U.S. law.
 
 1.3  All Ops operators will obtain proper licensing to transmit on needed frequencies  as per CDS 2.4.1.
@@ -137,7 +137,11 @@
 1.14  All CubeSat communications systems shall pass the vibration, shock, thermal, and visual inspection tests as outlined in section 3 of the CDS, or in GSFC-STD-7000A and SMC-S-016, or in the specifications provided by the launch provider.
 
 
+
+
 2.1  Power levels and Link Budget should be sufficient for a 450-700 km altitude sun-synchronous orbit.
+
+
 
 
 6.1  An image transmission protocol capable of conveying at least VGA (640x480) resolution images would be defined.
