@@ -221,12 +221,12 @@ HIL testing
 > Verification/tests: pipe sample output to GNC team to verify the format of the output.
 
 #### Input links/data pre-processing
-10. The system shall be able to identify earth-facing images to feed to the landmark inference model.
+8. The system shall be able to identify earth-facing images to feed to the landmark inference model.
 > Verification/test: software test with arbitrary sets of images to test the selection algorithm.
-11. The system shall process raw input images with adjustments on exposure, brightness, sharpness etc....(when required)
+9. The system shall process raw input images with adjustments on exposure, brightness, sharpness etc....(when required)
 > Verification/test: Simulate various different possible condition for input images. Feed into the system and test the performance of the ML model with and without filters, and test the performance of the ML model.
-12. The system shall transmit raw input image onto the GPU
+10. The system shall transmit raw input image onto the GPU
 > Verification/test: deploy the ML model on device, verify that 1) the model has access to the image on GPU, 2) the communication/launch overhead time on GPU.
-13. The system shall control input image rate into the ML model inference, e.g.: if the power can support 6X (where x is int) inference, at what ratios should we feed the next set of six images for inference?
+11. The system shall control input image rate into the ML model inference, e.g.: if the power can support 6X (where x is int) inference, at what ratios should we feed the next set of six images for inference?
 > Possible verification/test: test with different range of input rate and measure the model performance to find the best rate. The challenge is to have input images that emulate that scenario.
 
