@@ -151,7 +151,7 @@ HIL testing
 > Verification: Visual inspection and testing will be conducted to ensure the inhibits are present and functional.
 
 1.6 CubeSats shall not generate or transmit a signal earlier than 45 minutes after on-orbit deployment as per CDS 2.4.5.
-> Verification: RF transmission from satellite would only be enabled 45 minutes after on-orbit deployment via command from the ground station to disable the RF inhibit on the satellite.
+> Verification: RF transmission from satellite would only be enabled 45 minutes after on-orbit deployment via command from the ground station.
 
 1.7 Per CDS 2.3.2.4, if the CubeSat deployment switch toggles from the actuated state and back, the satellite shall reset to a pre-launch state, including reset of transmission and deployable timers.
 > Verification: The satellite controller will be monitored during deployment switch testing to ensure that the satellite resets to a pre-launch state when the switch is toggled back from the actuated state.
