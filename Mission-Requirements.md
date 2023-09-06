@@ -35,8 +35,8 @@
 > Verification/test: For components lacking radiation data, if required, threshold limits will be experimentally determined.
 > Note: If Pycube is being used by avionics, then the design team will apply for a waiver to waive further radiation testing apart from that which the Pycube is already verified.
 #### Vibration
-11. The CubeSat shall undergo random vibration testing as defined specifically by the Launch Provider.
-> Verification/test: Random vibration testing will be performed through the use of an outside vendor. The CubeSat will be subjected to levels and duration as defined specifically by the Launch Provider. If these metrics are not provided, the General Environmental Verification Standard (GEVS, GSFC-STD-7000A) and SMC-S-016 can be used to define testing environments and requirements. Random vibration testing ensures the safety of CubeSats, dispenser, and the primary launch vehicle payload.
+11. The CubeSat shall undergo random vibration testing as defined specifically by the General Environmental Verification Standard (GEVS, GSFC-STD-7000A).
+> Verification/test: Random vibration testing will be performed through the use of an outside vendor. The CubeSat will be subjected to levels and duration as defined specifically by the General Environmental Verification Standard (GEVS, GSFC-STD-7000A). If the Launch Provider provides specific levels and duration those shall be utilized to define testing environments and requirements instead. Random vibration testing ensures the safety of CubeSats, dispenser, and the primary launch vehicle payload.
 #### Shock
 12. The CubeSat shall undergo shock testing as defined specifically by the Launch Provider.
 > Verification/test: Typically, shock testing is not required for CubeSats unless prescribed by the Launch Provider. If specified, shock testing will be performed through the use of an outside vendor with levels defined by the Launch Provider. If these metrics are not provided, the General Environmental Verification Standard (GEVS, GSFC-STD-7000A) and SMC-S-016 can be used to define testing environments and requirements. 
