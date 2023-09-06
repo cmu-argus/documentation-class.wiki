@@ -51,7 +51,7 @@
 > Camera(s) must be able to take pictures and must have some view of the Earth and/or space
 > Cameras should adhere to the assigned power budget
 > There will be a visual test to see the output of the camera
-3. Satellite shall have and be able to utilize magnetic torque coils for detumbling and stabilization
+3. Satellite shall have and be able to use magnetic torque coils for detumbling and stabilization
 > Possible Test Method: The PCB containing the coil will be suspended in air, and the magnetic torque will be tested to see if it can be stabilized. (More Research is needed for this test)
 4. Embedded systems shall provide an interface to control the cameras and magnetic torque coils, as well as read sensors.
 > Get readings from all sensors.
