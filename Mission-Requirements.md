@@ -75,7 +75,7 @@
 2. The attitude actuator shall have enough range to orient CubeSat as required.
 > Verification/test  
 3. The attitude actuator shall be compact and lightweight to fit easily on CubeSat.
-> Based on the "1U CubeSat Acceptance Checklist" provided, the total mass of the satellite should be less than 2kg. And by doing some research online, the actuator should be weighted between 50g~250g (larger actuator: https://www.cubesatshop.com/product/gen-1-cubewheel-large/ smaller; actuator:https://www.cubesatshop.com/product/gen-1-cubewheel-small/).
+> Based on the "1U CubeSat Acceptance Checklist" provided, the total mass of the satellite should be less than 2kg. And by doing some research online, the actuator should be weighted between 50g~250g each, depending on the one actuator solution or the three actuators solution. (larger actuator: https://www.cubesatshop.com/product/gen-1-cubewheel-large/ smaller; actuator:https://www.cubesatshop.com/product/gen-1-cubewheel-small/).
 
 4. The attitude actuator to be capable of operating within the defined power budget of CubeSat.
 > Verification/test  
