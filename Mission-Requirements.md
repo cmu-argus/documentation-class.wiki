@@ -122,43 +122,57 @@
 > Verification/test: Verify on simulation. 
 
 
-### Ops and Groundstation
+### Ops and Ground Station
+1.1 All RF transmissions will comply with CDS 2.4.2, following all US radio license agreements.
+> Verification: RF transmission operating bands and antenna power would be limited to bands permitted by the operators’ licenses. Transmission from the satellite would only be initialized when the satellite is over the continental US.
 
-1.1  All RF transmissions will comply with CDS 2.4.2, following all US radio license agreements.
+1.2 CubeSat shall comply with CDS 2.4.6 ensuring that private entities (non-U.S. Government) under the jurisdiction or control of the United States who propose to operate a remote sensing space system (satellite), such as a visual imager, may need to have a remote sensing license as required by U.S. law.
+> Verification: NOAA CRSRA will first be consulted to determine whether the use case of our CubeSat requires a remote sensing license, then any required licenses will be obtained after submitting an application.
 
-1.2  CubeSat shall comply with CDS 2.4.6 ensuring that private entities (non-U.S. Government) under the jurisdiction or control of the United States who propose to operate a remote sensing space system (satellite), such as a visual imager, may need to have a remote sensing license as required by U.S.  law.
+1.3 All Ops operators will obtain proper licensing to transmit on needed frequencies as per CDS 2.4.1.
+> Verification: All Ops Team members will have at least a HAM radio technician license as per the FCC ULS database.
 
-1.3  All Ops operators will obtain proper licensing to transmit on needed frequencies  as per CDS 2.4.1.
+1.4 CubeSat radio operators will align with the IARU to coordinate radio frequencies of operation as per CDS 2.4.1.1.
+> Verification: A frequency coordination request for the CubeSat will be submitted to the IARU.
 
-1.4  CubeSat radio operators will align with the IARU to coordinate radio frequencies of operation as per CDS 2.4.1.1.
+1.5 Satellite should comply with CDS 2.3.7, requiring 3 independent RF inhibits prohibiting inadvertent RF transmission.
+> Verification: Visual inspection and testing will be conducted to ensure the inhibits are present and functional.
 
-1.5  Satellite should comply with CDS 2.3.7, requiring 3 independent RF inhibits prohibiting inadvertent RF transmission.
+1.6 CubeSats shall not generate or transmit a signal earlier than 45 minutes after on-orbit deployment as per CDS 2.4.5.
+> Verification: RF transmission from satellite would only be enabled 45 minutes after on-orbit deployment via command from the ground station to disable the RF inhibit on the satellite.
 
-1.6  CubeSats shall not generate or transmit a signal earlier than 45 minutes after on-orbit deployment as per CDS 2.4.5.
+1.7 Per CDS 2.3.2.4, if the CubeSat deployment switch toggles from the actuated state and back, the satellite shall reset to a pre-launch state, including reset of transmission and deployable timers.
+> Verification: The satellite controller will be monitored during deployment switch testing to ensure that the satellite resets to a pre-launch state when the switch is toggled back from the actuated state.
 
-1.7  Per CDS 2.3.2.4, if the CubeSat deployment switch toggles from the actuated state and back, the satellite shall reset to a pre-launch state, including reset of transmission and deployable timers.
+1.8 Effective radio transmissions shall be achievable within battery size limits as referred to in CDS 2.1.5.
+> Verification: RF transmission from the satellite on battery power will be tested to ensure sufficient power output under different battery charge levels.
 
-1.8  Effective radio transmissions shall be achievable within battery size limits as referred to in CDS 2.1.5.
-
-1.9  Stowed antenna should comply with CDS 2.2.1.1, fitting within the 10cm space allotment.
+1.9 Stowed antenna should comply with CDS 2.2.1.1, fitting within the 10cm space allotment.
+> Verification: Visual inspection will be conducted to ensure the stowed antenna is within the 10cm space allotment.
 
 1.10 Per CDS 2.2.4, deployables shall be constrained by the CubeSat, not the dispenser.
+> Verification: CubeSat deployment testing that does not include the dispenser ensures that deployables do not depend on the dispenser for deployment, and testing that do include the dispenser ensures that the dispenser does not hinder deployables from deploying.
 
 1.11 Per CDS 2.1.1, all parts shall remain attached to the CubeSats during launch, ejection and operation.
+> Verification: Mechanical tests will be conducted to ensure that parts and their attachments withstand forces expected during launch, ejection, and operation.
 
-1.12 Per CDS 2.4.4, all deployables such as booms, antennas, and solar panels shall wait to deploy a minimum of 30 minutes after the CubeSat's  deployment switch(es) are activated during dispenser ejection.
+1.12 Per CDS 2.4.4, all deployables such as booms, antennas, and solar panels shall wait to deploy a minimum of 30 minutes after the CubeSat's deployment switch(es) are activated during dispenser ejection.
+> Verification: Visual inspection and power monitoring during testing deployment ensures that deployables are not deployed within 30 minutes of deployment switch activation.
 
-1.13  Per CDS 2.1.7.1 CubeSats materials shall have a Total Mass Loss (TML) of less than or equal to 1.0 %.
+1.13 Per CDS 2.1.7.1 CubeSats materials shall have a Total Mass Loss (TML) of less than or equal to 1.0 %.
+> Verification: The mass of the CubeSat before and after being stored in a vacuum chamber (e.g. ASTM E595 test) are measured and compared to investigate mass loss caused by outgassing in vacuum.
 
 1.14 All CubeSat communications systems shall pass the vibration, shock, thermal, and visual inspection tests as outlined in section 3 of the CDS, or in GSFC-STD-7000A and SMC-S-016, or in the specifications provided by the launch provider.
-
+> Verification: Tests will be conducted on the CubeSat according to the specified documents.
 
 2.1 Power levels and Link Budget should be sufficient for a 450-700 km altitude sun-synchronous orbit.
-
+> Verification: RF communication between the satellite and ground station would be tested on Earth with attenuation to ensure sufficient power levels and Link Budget for the defined range.
 
 6.1 An image transmission protocol capable of conveying at least VGA (640x480) resolution images would be defined.
+> Verification: The image transmission protocol would be evaluated on Earth between the satellite and ground station. Images would be transmitted with added attenuation interference and distortion to simulate a lossier space environment. Received images would be compared to a reference image to evaluate protocol robustness.
 
 6.2 A general communication protocol would be defined for two-way operational commands, heartbeat, telemetry to and from the CubeSat.
+> Verification: The general communication protocol for transceiving commands, command responses, telemetry, and heartbeat would be evaluated on Earth between the satellite and ground station. The protocol would be tested in lossier environments to evaluate its robustness.
 
 
 
