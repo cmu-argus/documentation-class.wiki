@@ -134,13 +134,15 @@
 > Verification/test: Simulate the space environment and lighting conditions expected between 450-700 km altitude. Capture images and assess their clarity, focus, and overall quality.
 2. The camera system, in collaboration with the onboard ML model, shall support attitude determination with errors less than 15 degrees, and orbit determination with errors less than 50 kilometers.
 > Verification/test: Use a star tracker or another high-precision attitude determination system as a reference. Use simulated imagery with known landmarks and process these images with the onboard ML model to determine the spacecraft's attitude and orbit. Compare the attitude and orbit determined by the vision system to the reference to ensure errors are within 15 degrees and 50 kilometers.
-3. The camera shall capture images with a minimum resolution of VGA (640x480), but higher resolution is preferred (Need to check the hardware).
+3. The camera shall be capture multi-spectral images (Need to check the hardware).
+> Verification/test: Capture images using the camera system and verify that it can capture image in different wavelengths.
+4. The camera shall capture images with a minimum resolution of VGA (640x480), but higher resolution is preferred (Need to check the hardware).
 > Verification/test: Capture images using the camera system and verify that the resolution is at least VGA (640x480).
-4. The camera system shall have an onboard image compression capability to reduce the downlink bandwidth requirement.
+5. The camera system shall have an onboard image compression capability to reduce the downlink bandwidth requirement.
 > Verification/test: Capture multiple images in quick succession without downlinking. Ensure the system stores them without loss or corruption by then downlinking and verifying their integrity.
-5. The camera system shall feature a buffer or storage system to temporarily hold captured images before they are downlinked. (Give flexibility in when to downlink, in case of interruptions or priorities in communication)
+6. The camera system shall feature a buffer or storage system to temporarily hold captured images before they are downlinked. (Give flexibility in when to downlink, in case of interruptions or priorities in communication)
 > Verification/test: Capture multiple images in quick succession without downlinking. Ensure the system stores them without loss or corruption by then downlinking and verifying their integrity.
-6. The camera system shall be optimized for Earth observation, considering factors like focal length, sensor sensitivity, and field of view.
+7. The camera system shall be optimized for Earth observation, considering factors like focal length, sensor sensitivity, and field of view.
 > Verification/test: Simulate an Earth-like test environment, and assess the camera's focal length, sensor sensitivity, and field of view. Capture images and ensure they meet the desired quality and specifications, and compare image quality with existing Earth-image datasets at similar orbit conditions.
 
 #### ML model
