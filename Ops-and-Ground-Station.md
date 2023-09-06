@@ -3,7 +3,7 @@ Folder for Ops Documentation
 
 # HAM Resources
 
-## Technician Class Study Guide:
+## Technician Class Study Guides:
 [hamexam.org](https://hamexam.org/)
 
 [hamstudy.org](https://hamstudy.org/tech2022)
@@ -11,7 +11,7 @@ Folder for Ops Documentation
 [2018-no-nonsense-tech-study-guide-v1-1.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12507356/2018-no-nonsense-tech-study-guide-v1-1.pdf)
 
 
-## General Class Study Guide:
+## General Class Study Guides:
 [hamexam.org](https://hamexam.org/)
 
 [hamstudy.org](https://hamstudy.org/general2023)
@@ -19,7 +19,7 @@ Folder for Ops Documentation
 [No Nonsense General Class Study   Guide.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12507357/No.Nonsense.General.Class.Study.Guide.pdf)
 
 
-## Extra Class Study Guide:
+## Extra Class Study Guides:
 [hamexam.org](https://hamexam.org/)
 
 [hamstudy.org](https://hamstudy.org/extra2020)
