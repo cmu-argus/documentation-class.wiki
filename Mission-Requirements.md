@@ -41,8 +41,8 @@
 > Send signal to torque coils.
 5. Satellite shall have solar panels to generate power for the all of the satellite’s components. The satellite must source more power than is expended on average for each complete orbit. The satellite must have solar panels on each face to generate power in any orientation.
 > Verification/test: place the satellite solar panels in the sun and ensure that we are sourcing expected power based on the panel’s datasheet.
-6. Requirement
-> Verification/test
+6. Satellites shall possess enough compute power to run the trained ML model and control all the other aspects of embedded systems. The compute node will adhere to power budget defined in the specifications.
+> Verification/test : Run the trained Model and software stack on the satellite hardware and collect all parameters (power, comms etc) for adherence to budgets.
 7. The satellite shall work functionally and supply designed power to the satellite within a temperature range and radiation range.
 > Verification/test: place the satellite in an environment in various temperature and radiation levels to verify the functionality of the satellite
 8. Satellite shall be able to monitor code execution and reset if identify crashes.
