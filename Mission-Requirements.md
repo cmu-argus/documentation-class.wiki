@@ -133,7 +133,7 @@ SIL testing
 2. The estimator shall localize with minimal error compared to ground truth on simulation.
 > Verification/test: Verify the estimator minimal error on simulation. 
 
-3. The estimator is able to detect its orientation with an accuracy suitable for CubeSat applications.
+3. The estimator shall be able to determine its attitude with an accuracy suitable for CubeSat applications.
 > Verification/test: Verify on simulation. 
 
 
