@@ -1,7 +1,7 @@
 | Link | Interface | Dimensions | Mass | Power | Resolution |
 |-|-|-|-|-|-|
 
-Plots of Ground Sampling Distance v/s Altitude for a set of given range of pixel sizes:
+Plots of Ground Sampling Distance v/s Altitude for a set of given range of pixel sizes and focal lengths:
 
 ![plot_1 40e-06](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/assets/49280550/b163baab-df2b-4bc1-b709-5827b9dfab25)
 ![plot_1 76e-06](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/assets/49280550/4a2a5b13-0b5d-47b1-937b-7095d149b265)
