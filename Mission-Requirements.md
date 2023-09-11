@@ -95,23 +95,17 @@
 > "Calculations show that the GCR dose rate varied from a low of 40 μGy/day during the last solar maximum (1989-1990) to high of 145 μGy/day during the current solar minimum (1995-1996)." (Gautam D. Badhwar. "The Radiation Environment in Low-Earth Orbit" Radiation Research, Vol. 148, No. 5, Supplement: Space Radiation Damage and Biodosimetry. https://www-jstor-org.cmu.idm.oclc.org/journal/radirese (Nov., 1997)) We can send our electronic parts to one of the radiation labs and check their tolerance.
 
 #### Simulation
-1. The simulation should simulate LEO environment.
-> Verification/test: Characteristics of LEO environment: 
-Ultra-high Vacuum: 5×10-10 Torr
-Thermal Cycling (±100°C)
-Ionizing Radiation: electrons, protons, heavy ions
-Vacuum UV: 10-6 W/m2
-Atomic Oxygen (AO), Flux: 1013-1015 AO/(cm2·s) at altitudes of 300-500 km, Collision Energy: ~5 eV
-Orbital Debris: Man-made objects in orbit serving no useful purpose, with sizes between microns and several meters, and collision velocities of up to 15 km/s (https://www.gov.il/en/departments/publications/reports/low_earth_orbit)
+1. The simulator shall be capable of simulating perturbing forces affecting a rigid body in Low-Earth Orbit (LEO), which includes the Earth oblateness effects (J2), the atmospheric drag, the solar radiation pressure, etc. within some customized accuracy
+> Verification/test: The simulation results will be tested against existing off-the-shelf simulators or real data samples from the real sensor and calibrated according to those data samples.
 
-2. The simulation should simulate the 2-body problem:
-> Verification/test: Use RK4 and Newton's law of gravity to find the states of the satellite. Given G = (6.67259±0.00085)*(10^-11) m^3kg^-1s^-2) and Earth's mass = 5.974*(10^24) kg
+2. The simulation shall have the ability to conduct randomized simulations (Monte-Carlo) and perform sensitivity analysis over given test cases.
+> Verification/test: The simulation results will be tested against existing off-the-shelf simulators or real data samples from the real sensor and calibrated according to those data samples.
 
-3. The simulation should simulate all other forces that would act on the satellite.
-> Verification/test: Atmospheric drag, solar radiation pressure, sun and moon gravity, the magnetic field of the earth, J2 perturbation etc. (In LEO environment, the perturbation level can be determined as Earth shape > atmospherical > sun/moon gravity > solar radiation pressure)
+3. The simulation needs to let users choose different parameters such as the dynamics of a 6 DOF rigid-body, satellite parameters, and sensors with customized error models:
+> Verification/test: The simulation results will be tested against existing off-the-shelf simulators or real data samples from the real sensor and calibrated according to those data samples.
 
-4. The simulation needs to let users choose different parameters:
-> Verification/test: 6 DOF rigid-body dynamics of the satellite, sensors with customized error models, orbital parameters, etc.
+4. The simulation needs to have some visual output for users to see:
+> Verification/test: unit testing
 
 #### Attitude Control Algorithm
 1. The control algorithm shall be capable of meeting the mission pointing requirements.
