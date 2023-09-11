@@ -11,7 +11,12 @@ Where:
 - Altitude is the height from which the image is taken.
 - Focal length is the distance between the camera's sensor and its lens.
 
-Plots of Ground Sampling Distance v/s Altitude for a set of given range of pixel sizes and focal lengths:
+
+## Ground Sample Distance (GSD) vs. Altitude Plots
+
+For each pixel size (ranging from 1.40e-06 to 3.20e-06), we computed the GSD values for each combination of focal length and altitude.
+A plot is generated where the x-axis represents the altitude (ranging from 400 km to 750 km) and the y-axis represents the GSD values (in m/px).
+Various lines represent different focal lengths, and there are reference horizontal lines drawn for specific GSD values like the Okeechobee Limit, Landsat, Dove, and WorldView which represent common or notable standards for remote sensing applications.
 
 ![plot_1 40e-06](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/assets/49280550/b163baab-df2b-4bc1-b709-5827b9dfab25)
 ![plot_1 76e-06](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/assets/49280550/4a2a5b13-0b5d-47b1-937b-7095d149b265)
