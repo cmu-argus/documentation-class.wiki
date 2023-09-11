@@ -94,7 +94,21 @@
 5. The attitude actuator shall meet the required radiation tolerance for space-grade applications.
 > "Calculations show that the GCR dose rate varied from a low of 40 μGy/day during the last solar maximum (1989-1990) to high of 145 μGy/day during the current solar minimum (1995-1996)." (Gautam D. Badhwar. "The Radiation Environment in Low-Earth Orbit" Radiation Research, Vol. 148, No. 5, Supplement: Space Radiation Damage and Biodosimetry. https://www-jstor-org.cmu.idm.oclc.org/journal/radirese (Nov., 1997)) We can send our electronic parts to one of the radiation labs and check their tolerance.
 
+#### Simulation
+1. The simulation should simulate LEO environment.
+> Verification/test: Characteristics of LEO environment: 
+Ultra-high Vacuum: 5×10-10 Torr
+Thermal Cycling (±100°C)
+Ionizing Radiation: electrons, protons, heavy ions
+Vacuum UV: 10-6 W/m2
+Atomic Oxygen (AO), Flux: 1013-1015 AO/(cm2·s) at altitudes of 300-500 km, Collision Energy: ~5 eV
+Orbital Debris: Man-made objects in orbit serving no useful purpose, with sizes between microns and several meters, and collision velocities of up to 15 km/s (https://www.gov.il/en/departments/publications/reports/low_earth_orbit)
 
+2. The simulation should simulate the 2-body problem:
+> Verification/test: Use RK4 and Newton's law of gravity to find the states of the satellite. Given G = (6.67259±0.00085)*(10^-11) m^3kg^-1s^-2) and Earth's mass = 5.974*(10^24) kg
+
+3. The simulation should simulate all other forces that would act on the satellite.
+> Verification/test: Atmospheric drag, solar radiation pressure, sun and moon gravity, etc.
 
 
 #### Attitude Control Algorithm
