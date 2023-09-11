@@ -20,7 +20,7 @@
 4. The CubeSat shall utilize passive methods for temperature regulation and control of all on board components.
 > Verification/test: Simulate a steady environment of the orbit our CubeSat will encounter to initially validate the design is passively cold biased. Perform a steady state Thermal Vacuum test at these same levels to ensure the CubeSat is passively cold biased.
 5. The CubeSat shall employ and utilize known techniques and materials for temperature control from NASA SOA Small Spacecraft Technology 7.0 Thermal Control and CDS 2.2.12.
-> Verification/test: Verify and select only tested/approved aerospace grade materials and techniques from the following specifications.
+> Verification/test: Verify and select only tested/approved aerospace grade materials and techniques from the following specifications. All selected materials shall be documented in a system wide BOM.
 6. The CubeSat shall maintain operating temperatures for all on board components including but not restricted to PCB’s, solar panels, transmitters, cameras, GPU, actuators, sensors, and batteries.
 > Verification/test: The system will first be simulated through all stages of the mission using Thermal Desktop to thermally validate the design. Transient and steady state TVAC tests at these same levels will then be completed to ensure all components stay within operating limits during the entire duration of the mission. These results will then be cross checked against our initial Thermal Desktop simulations to further validate the design.
 #### Coms/Ops
