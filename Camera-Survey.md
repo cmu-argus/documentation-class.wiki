@@ -1,6 +1,16 @@
 | Link | Interface | Dimensions | Mass | Power | Resolution |
 |-|-|-|-|-|-|
 
+## Ground Sample Distance (GSD) Calculation
+The GSD for a sensor in a satellite or aerial platform measures the distance between two consecutive pixel centers measured on the ground. In simple terms, GSD represents how big one pixel is on the ground. The lower the GSD, the higher the spatial resolution of the image.
+
+GSD = (pixel size × altitude) / focal length
+
+Where:
+- Pixel size is the size of each pixel sensor.
+- Altitude is the height from which the image is taken.
+- Focal length is the distance between the camera's sensor and its lens.
+
 Plots of Ground Sampling Distance v/s Altitude for a set of given range of pixel sizes and focal lengths:
 
 ![plot_1 40e-06](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/assets/49280550/b163baab-df2b-4bc1-b709-5827b9dfab25)
