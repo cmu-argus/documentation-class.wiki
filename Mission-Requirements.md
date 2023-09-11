@@ -95,16 +95,16 @@
 > "Calculations show that the GCR dose rate varied from a low of 40 μGy/day during the last solar maximum (1989-1990) to high of 145 μGy/day during the current solar minimum (1995-1996)." (Gautam D. Badhwar. "The Radiation Environment in Low-Earth Orbit" Radiation Research, Vol. 148, No. 5, Supplement: Space Radiation Damage and Biodosimetry. https://www-jstor-org.cmu.idm.oclc.org/journal/radirese (Nov., 1997)) We can send our electronic parts to one of the radiation labs and check their tolerance.
 
 #### Simulation
-1. The simulator shall be capable of simulating perturbing forces affecting a rigid body in Low-Earth Orbit (LEO), which includes the Earth oblateness effects (J2), the atmospheric drag, the solar radiation pressure, etc. within some customized accuracy
+1. The simulator shall be capable of simulating perturbing forces affecting a rigid body in Low-Earth Orbit (LEO), which includes the Earth oblateness effects (J2), the atmospheric drag, the solar radiation pressure, the magnetic field of the earth, etc. within some customized accuracy
 > Verification/test: The simulation results will be tested against existing off-the-shelf simulators or real data samples from the real sensor and calibrated according to those data samples.
 
 2. The simulation shall have the ability to conduct randomized simulations (Monte-Carlo) and perform sensitivity analysis over given test cases.
-> Verification/test: The simulation results will be tested against existing off-the-shelf simulators or real data samples from the real sensor and calibrated according to those data samples.
+> Verification/test: See if the randomized results fit the expected behavior
 
 3. The simulation needs to let users choose different parameters such as the dynamics of a 6 DOF rigid-body, satellite parameters, and sensors with customized error models:
 > Verification/test: The simulation results will be tested against existing off-the-shelf simulators or real data samples from the real sensor and calibrated according to those data samples.
 
-4. The simulation needs to have some visual output for users to see:
+4. The simulation needs to have some visual output for users to see and replicate the measurements given by the vision system:
 > Verification/test: unit testing
 
 #### Attitude Control Algorithm
