@@ -64,18 +64,18 @@
 
 ### Simulation and GNC
 #### Sensors
-1. Attitude sensor shall meet all dimension and weight specifications required to be mounted on CubeSat
-> Verification/test: Study specification sheet and cubesat documentation 
-2. Attitude sensor shall satisfy all space grade requirement related to radiation tolerance 
-> Verification/test: Verify from sensor documentation and mission requirements 
-3. Attitude sensor shall perform accurately in required temperature ranges and withstand temperature fluctuations
-> Verification/test: Verify from specification sheet and study mission requirements. Verify performance under varying temperature in test setup 
-4. Attitude sensor shall have desired level of accuracy required for cubesat operations
-> Verification/test: Develop a test bed to verify sensor performance and accuracy 
-5. Attitude sensor shall minimize power consumption and meet power budget of on board avionics
-> Verification/test: Operate the sensor for long duration and monitor power consumption  
-6. Attitude sensor shall have an update rate that is fast enough to have desired estimator performance
-> Verification/test: Verify and monitor performance on test bed    
+1. System shall have vision subsystem which outputs pose estimates and noise model
+> Verification/test: 
+2. System shall use combination of sensors to determine attitude  and orbit  
+> Verification/test:  
+3. System shall have star tracker sensor with 8 arcsecond accuracy
+> Verification/test: 
+4. System shall have magnetometers with 0.5deg to 3 deg accuracy
+> Verification/test:  
+5. System shall have sun sensors with 0.1 deg accuracy
+> Verification/test:   
+6. System shall have inertial sensors with 3 orthogonal gyros and 3 orthogonal accelerometers with gyros of 0.15deg accuracy  and accelerometers of 3 mu g
+> Verification/test:     
 
 
 #### Actuators
