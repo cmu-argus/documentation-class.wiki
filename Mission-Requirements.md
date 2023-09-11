@@ -27,21 +27,19 @@
 7. Antenna deployment shall comply with CDS 2.4.4 and deploy at a minimum 30 minutes after dispenser ejection.
 > Verification/test: Antenna deployment will be verified across a variety of 3D printed models and flight units. A flight unit will be subjected to simulated mission operations to test the deployable under critical conditions. The precise control of the antenna’s deployment under these conditions will verify the deployable’s compliance with CDS 2.4.4.
 8. The CubeSat shall comply with CDS 2.3.8 and have at least three independent inhibits to prohibit the inadvertent release of any deployable structures.
-> Verification/test: Mission operations should be simulated to test redundancy of the inhibitory devices. A signal should be sent to operate the deployables with one of the independent inhibitory devices active to ensure no release is caused. This should be completed with each device to ensure their individual effectiveness. Finally a full scale test should be performed with all 3 inhibitory devices active.
-9. All CubeSat deployables' likelihood of failure shall be six sigma, ensuring consistent and dependable deployments during operation.
-> Verification/test: Simulated mission operations should be utilized to robustly test the effectiveness of the deployables. An effectiveness test should be performed to ensure the deployables operate at a verified confidence level. A predetermined amount of full scale flight like deployables should be developed and actuated. The success rate of each unit’s deployables should then be statistically analyzed to ensure they are operating within the required sigma level.  
+> Verification/test: Mission operations should be simulated to test redundancy of the inhibitory devices. A signal should be sent to operate the deployables with one of the independent inhibitory devices active to ensure no release is caused. This should be completed with each device to ensure their individual effectiveness. Finally a full scale test should be performed with all 3 inhibitory devices active. 
 #### Radiation
-10. The total ionizing dose (TID) shall remain within the manufacturers' specifications for each commercial-off-the-shelf component.
+9. The total ionizing dose (TID) shall remain within the manufacturers' specifications for each commercial-off-the-shelf component.
 > Verification/test: For components lacking radiation data, if required, threshold limits will be experimentally determined.
 > Note: If Pycube is being used by avionics, then the design team will apply for a waiver to waive further radiation testing apart from that which the Pycube is already verified.
 #### Vibration
-11. The CubeSat shall undergo random vibration testing as defined specifically by the General Environmental Verification Standard (GEVS, GSFC-STD-7000A).
+10. The CubeSat shall undergo random vibration testing as defined specifically by the General Environmental Verification Standard (GEVS, GSFC-STD-7000A).
 > Verification/test: Random vibration testing will be performed through the use of an outside vendor. The CubeSat will be subjected to levels and duration as defined specifically by the General Environmental Verification Standard (GEVS, GSFC-STD-7000A). If the Launch Provider provides specific levels and duration those shall be utilized to define testing environments and requirements instead. Random vibration testing ensures the safety of CubeSats, dispenser, and the primary launch vehicle payload.
 #### Shock
-12. The CubeSat shall undergo shock testing as defined specifically by the Launch Provider.
+11. The CubeSat shall undergo shock testing as defined specifically by the Launch Provider.
 > Verification/test: Typically, shock testing is not required for CubeSats unless prescribed by the Launch Provider. If specified, shock testing will be performed through the use of an outside vendor with levels defined by the Launch Provider. If these metrics are not provided, the General Environmental Verification Standard (GEVS, GSFC-STD-7000A) and SMC-S-016 can be used to define testing environments and requirements. 
 #### Off-gassing
-13. The CubeSat materials shall exhibit Total Mass Loss (TML) of less than or equal to 1.0% and a Collected Volatile Condensable Material (CVCM) of less than or equal to 0.1%.
+12. The CubeSat materials shall exhibit Total Mass Loss (TML) of less than or equal to 1.0% and a Collected Volatile Condensable Material (CVCM) of less than or equal to 0.1%.
 > Verification/test: A NASA-approved list of low out-gassing materials will be consulted during CubeSat construction to prevent contamination of other spacecraft during launch. Out-gassing rates will be measured during thermal vacuum testing with the thermal bakeout test. The thermal bakeout test shall measure the amount of mass desorbed and ensure that no deposits are settled on the spacecraft surface.
 
 ### Avionics
