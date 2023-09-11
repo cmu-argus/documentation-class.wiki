@@ -108,7 +108,10 @@ Orbital Debris: Man-made objects in orbit serving no useful purpose, with sizes 
 > Verification/test: Use RK4 and Newton's law of gravity to find the states of the satellite. Given G = (6.67259±0.00085)*(10^-11) m^3kg^-1s^-2) and Earth's mass = 5.974*(10^24) kg
 
 3. The simulation should simulate all other forces that would act on the satellite.
-> Verification/test: Atmospheric drag, solar radiation pressure, sun and moon gravity, J2 perturbation etc. (In LEO environment, the perturbation level can be determined as: Earth shape > atmospherical > sun/moon gravity > solar radiation pressure)
+> Verification/test: Atmospheric drag, solar radiation pressure, sun and moon gravity, the magnetic field of the earth, J2 perturbation etc. (In LEO environment, the perturbation level can be determined as Earth shape > atmospherical > sun/moon gravity > solar radiation pressure)
+
+4. The simulation needs to let users choose different parameters:
+> Verification/test: 6 DOF rigid-body dynamics of the satellite, sensors with customized error models, orbital parameters, etc.
 
 #### Attitude Control Algorithm
 1. The control algorithm shall be capable of meeting the mission pointing requirements.
