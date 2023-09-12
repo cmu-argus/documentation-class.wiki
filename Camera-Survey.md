@@ -24,8 +24,8 @@ Various lines represent different focal lengths, and there are reference horizon
 ![plot_2 48e-06](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/assets/49280550/fce38ffb-0bd4-4d5c-86e5-527309787e15)
 ![plot_2 84e-06](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/assets/49280550/45603de1-b4f3-4170-ba0c-d5460881a4b8)
 ![plot_3 20e-06](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/assets/49280550/1e892119-a1bd-432c-a948-f19d0af0aad5)
-![plot_3 20e-06](https://github.com/cmu-spacecraft-design-build-fly-2023/vision/blob/main/configs.png)
-![3D Interactive Plot](https://colab.research.google.com/drive/1dYBfn46F_N_2GpIEMuy9g8GjoFb23D5T?usp=sharing)
+![plot_3 3d](https://github.com/cmu-spacecraft-design-build-fly-2023/vision/blob/main/configs.png)
+[3D Interactive Plot](https://colab.research.google.com/drive/1dYBfn46F_N_2GpIEMuy9g8GjoFb23D5T?usp=sharing)
 
 ## Analysis
 - Pixel Size: With an increase in pixel size (while keeping other factors constant), the GSD will increase. This means that the spatial resolution will be coarser.
