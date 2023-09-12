@@ -33,7 +33,7 @@ Various lines represent different focal lengths, and there are reference horizon
 - Altitude: As altitude increases (keeping other factors constant), GSD will increase, resulting in a coarser spatial resolution. This makes sense since the higher you are, the larger the area each pixel will cover.
 
 
-Operations per second v/s Actual Frame Process Time Plots with varying pixel sizes and operations per frame :
+##Operations per second v/s Actual Frame Process Time Plots with varying pixel sizes and operations per frame :
 
 ![Ops_vs_Actual_Frame_Process_Time_Pixel_1 40e-06_OpsPerFrame_2 96e+11](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/assets/49280550/feb19b1a-1fd0-4561-b266-52e9b5fe2468)
 ![Ops_vs_Actual_Frame_Process_Time_Pixel_1 40e-06_OpsPerFrame_3 16e+11](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/assets/49280550/c3b78026-2551-48c5-a871-43186ae7150d)
