@@ -23,3 +23,11 @@ The critical insight comes from the deadlines and the intersection with the dead
 - A smaller focal length would result in a larger GSD, meaning the satellite covers more ground per frame, potentially reducing the deadline time.
 - A larger focal length would yield a finer resolution but at the cost of covering less ground per frame, potentially increasing the deadline time.
 
+![Ops_vs_Inference_@1 40e-06_ops_8 80e+09](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/assets/97814993/fde4352e-834b-4770-b208-89cd46aa3504)
+![Ops_vs_Inference_@1 76e-06_ops_8 20e+10](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/assets/97814993/fbbc4675-56a4-4822-80e4-2e25766cd009)
+![Ops_vs_Inference_@2 12e-06_ops_2 96e+11](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/assets/97814993/ae395026-99d8-41c9-bfe1-e1139a83712b)
+![Ops_vs_Inference_@2 48e-06_ops_3 16e+11](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/assets/97814993/b8a8cfc4-2916-42ee-96d9-ff4812607d1d)
+![Ops_vs_Inference_@2 84e-06_ops_3 86e+11](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/assets/97814993/ebc41a33-a323-400d-b2a7-850e0c90cc6e)
+![Ops_vs_Inference_@3 20e-06_ops_4 34e+11](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/assets/97814993/5a226def-9882-45cc-8be0-fdeff52481c4)
+
+
