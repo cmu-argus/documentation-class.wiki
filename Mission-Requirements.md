@@ -36,32 +36,49 @@
 > Verification/test: A NASA-approved list of low out-gassing materials will be consulted during CubeSat construction to prevent contamination of other spacecraft during launch. Out-gassing rates will be measured during thermal vacuum testing with the thermal bakeout test. The thermal bakeout test shall measure the amount of mass desorbed and ensure that no deposits are settled on the spacecraft surface.
 
 ### Avionics
-1. Satellite shall have an IMU for collecting data on linear acceleration, angular velocity, and earth’s magnetic field. System can collect data from the gyroscope, accelerometer, and magnetometer built into the IMU.
-> Verification/test: Write a test script to collect data from IMU and write to serial, and verify output data is valid for changes in orientation and acceleration.
-2. Satellite shall have the hardware and software capabilities to power and use 6 cameras (one on each face) to capture and analyze images of the Earth
-> Camera(s) must be able to take pictures and must have some view of the Earth and/or space
-> Cameras should adhere to the assigned power budget
-> There will be a visual test to see the output of the camera
-3. Satellite shall have and be able to use magnetic torque coils for detumbling and stabilization
-> Possible Test Method: The PCB containing the coil will be suspended in air, and the magnetic torque will be tested to see if it can be stabilized. (More Research is needed for this test)
-4. Embedded systems shall provide an interface to control the cameras and magnetic torque coils, as well as read sensors.
-> Get readings from all sensors.
-> Send signals to take pictures on cameras, getting an image back.
-> Send signal to torque coils.
-5. Satellite shall have solar panels to generate power for the all of the satellite’s components. The satellite must source more power than is expended on average for each complete orbit. The satellite must have solar panels on each face to generate power in any orientation.
-> Verification/test: place the satellite solar panels in the sun and ensure that we are sourcing expected power based on the panel’s datasheet.
-6. Satellites shall possess enough compute power to run the trained ML model and control all the other aspects of embedded systems. The compute node will adhere to power budget defined in the specifications.
-> Verification/test : Run the trained Model and software stack on the satellite hardware and collect all parameters (power, comms etc) for adherence to budgets.
-7. The satellite shall work functionally and supply designed power to the satellite within a temperature range and radiation range.
-> Verification/test: place the satellite in an environment in various temperature and radiation levels to verify the functionality of the satellite
-8. Satellite shall be able to monitor code execution and reset if identify crashes.
-> Verification/test: Install watchdog timers for all the components and verify that they can identify crashes and reset that component.
-9. Satellite shall have a communication system that is able to send and receive information from and to the ground station. System shall possess the capability to receive commands from the ground station and send back telemetry, heartbeat and responses to commands back to the ground station. System shall be able to send VGA (640x480) resolution images back to the ground station
-> Verification/test: Attenuate transceiver power to simulate the distance and make sure the radio module onboard works as specified in the datasheet.
-10. Satellite should follow a fault-tolerant design and have backup hardware and procedures in case of critical component failures. Details of possible faults will be provided as the design progresses.
+#### Power
+1. A power budget shall be created to ensure that any one component or process does not consume more power than is sourced for a single orbit around the earth, including the times when the satellite is not in direct sunlight.
+> Verification/test: Datasheets from selected components, modeled timeline of power expense, and modeled timeline of power sourcing for best, average, worst-case orbits will be used to verify power budget efficacy.
+2. The satellite shall have batteries onboard with enough maximum energy storage to power all devices and run all operating procedures for each orbit.
+> Verification/test: Modeled timeline of power expense for best, average, and worst-case orbits will be used to verify power storage levels.
+3. Satellite shall have solar panels to generate power for the all of the satellite’s components. The satellite must source more power than is expended on average for each complete orbit.
+> Verification/test: Place the satellite solar panels in the sun, adjusting for atmospheric and incidence angle effects, and ensure that we are sourcing expected power based on the panel’s datasheet. This verification can also be done using a sun simulator.
+4. The satellite shall be able to control the power consumption of all onboard sensors, actuators, computing modules, and RF modules to ensure that we can source enough power for critical functions. This control includes turning off power to certain components or placing into a “sleep” mode.
+> Verification/test: Place satellite into standard operating modes as well as low power modes and ensure that power consumption aligns with power budget and power timeline.
+5. The satellite shall have an onboard battery management unit so that informed power-expense decisions can be made about running certain procedures at any time.
+> Verification/test: Requires testing proper function of the BMU. Will also require creating fake data and testing (unit/integration) runtime decisions made based on battery levels.
+#### Software
+1. The satellite shall follow a fault-tolerant design and have backup procedures in place in case of critical component failures. The satellite shall monitor code execution and reset if it crashes.
 > Verification/test: Fault injection and verification of proper response.
-
-
+2. The satellite shall provide an interface for activating/deactivating the magnetic torque coils for attitude control algorithms.
+> Verification/test: Code peer reviews, unit testing, and integration testing.
+3. The satellite shall provide an interface for activating cameras to capture images and collect image data from each camera with the main control unit.
+> Verification/test: Code peer reviews, unit testing, and integration testing.
+4. The satellite shall provide an interface for transferring images collected by the main control unit to the machine learning compute module.
+> Verification/test: Code peer reviews, unit testing, and integration testing.
+5. The satellite shall provide an interface for reading IMU data (data from gyroscope, accelerometer, and magnetometer) so that it can be used as input to attitude control algorithms.
+> Verification/test: Code peer reviews, unit testing, and integration testing.
+6. The satellite shall provide an interface with the RF module for receiving commands, passing telemetry data, and image data.
+> Verification/test: Code peer reviews, unit testing, and integration testing.
+7. The satellite shall provide an interface for communicating hardware faults to each of the subsystem algorithms (GNC, vision, ops) so the algorithm can recover from these faults.
+> Verification/test: Fault injection and response verification.
+#### Hardware
+1. All developed PCBs and additional hardware shall designed so that they can integrate with the CubeSat chassis and meet all dimension requirements.
+> Verification/test: Inspection and measurement.
+2. Satellite should follow a fault-tolerant design and have backup hardware in case of critical component failures. Details of possible faults will be provided as the design progresses.
+> Verification/test: Fault injection and verification of proper response.
+3. All satellite components shall able to endure the temperature range of -40°C to +80°C.
+> Verification/test: Testing will be handled by mechanical team. Should ensure that all selected components can operate at the given temperature.
+4. All satellite components and hardware shall be chosen and designed in a way that it can endure the radiation ranges it will experience in space.
+> Verification/test: Radiation testing will be done on the satellite or design will largely rely on PyCubed satellite which is already spec’d and tested for radiation exposure.
+5. All satellite hardware shall be properly grounded to ensure that charges are uniformly distributed across the satellite system.
+> Verification/test: Continuity probing will be done on all chassis hardware and PCBs ground planes to ensure that uniform grounding is taking place.
+6. The satellite shall have solar panels on each external face to ensure that power can be sourced in any orientation.
+> Verification/test: Inspection and testing of proper connection between solar panels and the battery.
+7. The satellite shall have onboard non-volatile memory to store telemetry data, compressed images, and other critical data that must be preserved in case of a hardware fault.
+> Verification/test: Testing the read/write capabilities of the non-volatile storage, recovery from data corruption, and ability to handle sudden power failures.
+8. The PCB shall include three inhibit switches for disconnecting power to the system so that satellite function does not interfere with launch comms.
+> Verification/test: Simulate test that ensures inhibit switches are only activated when released from the deployment tube.
 ### Simulation and GNC
 #### Sensors
 1. System shall have vision subsystem which outputs pose estimates and noise model
