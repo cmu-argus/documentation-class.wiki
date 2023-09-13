@@ -107,7 +107,7 @@
 5. The simulator shall provide a well-defined software interface with minimal set-up for the estimation and control subsystem
 > Verification/test: Perform unit testing.
 6. The simulator shall provide a visual interface displaying the model of the satellite under the effects of its dynamics. TBD
-Verification/test: Perform unit testing.
+> Verification/test: Perform unit testing.
 
 
 #### Attitude Control Algorithm
