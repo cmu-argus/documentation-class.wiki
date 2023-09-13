@@ -10,7 +10,7 @@
 
 ### Mechanical
 #### Structural
-1. The CubeSat shall fit into to the 1U bounding box of 10 x 10 x 10 cm and weigh between 1.5kg and 2.0 kg as CDS 2.2.10. The center of gravity shall fall within +/- 2 cm on all axes as per CDS 2.2.11.
+1. The CubeSat shall fit into to the 1U bounding box of 10 x 10 x 10 cm and weigh between 1.5kg and 2.0 kg as per CDS 2.2.10. The center of gravity shall fall within +/- 2 cm along all axes as per CDS 2.2.11.
 > Verification/Test: CAD chassis models will be designed based on standard CubeSat chassis manufacturers. Furthermore, the CubeSat Inspection and Fit-Check Procedure and 1U CubeSat Acceptance List will be used to verify the CubeSat meets the dimensional requirements outlined in Cal Poly CubeSat Laboratory CubeSat Design Specification Appendix B, Rev 14.1. Dimension requirement constraints will be verified both in CAD modeling software and with 3D printed prototypes prior to CubeSat construction.
 2. The internal Cubesat structure will consist of a stack of printed circuit boards (number TBD), all conforming to CDS section 2.3.
 > Verification/Test: Different stack configurations and connection ideas will be 3D printed to evaluate fit within the CubeSat chassis.  
