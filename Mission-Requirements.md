@@ -10,30 +10,32 @@
 
 ### Mechanical
 #### Structural
-1. The CubeSat shall fit into to the 1U bounding box of 10 x 10 x 10 cm and weigh no more than 2kg.
-> Verification/Test: CAD chassis models will be obtained from a NASA-approved commercial agency, such as Pumpkin Space. Furthermore, the CubeSat Inspection and Fit-Check Procedure and 1U CubeSat Acceptance List will be used to verify the CubeSat meets the dimensional requirements outlined in Cal Poly CubeSat Laboratory CubeSat Design Specification Appendix B, Rev 14.1. Dimension requirement constraints will be verified both in CAD modeling software and with 3D printed prototypes prior to CubeSat construction.
-2. Three identical CubeSat prototypes should be built.
+1. The CubeSat shall fit into to the 1U bounding box of 10 x 10 x 10 cm and weigh between 1.5kg and 2.0 kg as CDS 2.2.10. The center of gravity shall fall within +/- 2 cm on all axes as per CDS 2.2.11.
+> Verification/Test: CAD chassis models will be designed based on standard CubeSat chassis manufacturers. Furthermore, the CubeSat Inspection and Fit-Check Procedure and 1U CubeSat Acceptance List will be used to verify the CubeSat meets the dimensional requirements outlined in Cal Poly CubeSat Laboratory CubeSat Design Specification Appendix B, Rev 14.1. Dimension requirement constraints will be verified both in CAD modeling software and with 3D printed prototypes prior to CubeSat construction.
+2. The internal Cubesat structure will consist of a stack of printed circuit boards (number TBD), all conforming to CDS section 2.3.
+> Verification/Test: Different stack configurations and connection ideas will be 3D printed to evaluate fit within the CubeSat chassis.  
+3. Three identical CubeSat prototypes should be built.
 > Verification/Test: These models shall be identical to the flight model and may be used for qualification testing by the Launch Provider.
-3. The CubeSat shall interface with the CubeSat deployer without damage to the deployer or other potential CubeSats sharing the deployer.
+4. The CubeSat shall interface with the CubeSat deployer without damage to the deployer or other potential CubeSats sharing the deployer.
 > Verification/Test: Deployment will be simulated using 3D printed models of both the CubeSat and the Dispenser to ensure proper fit. Rails will be designed adhering to the CubeSat Design Specifications Rev 14.1 document, regarding roughness and dimensions. This will be specified once the pod type is determined. Furthermore, the resulting tumbling by the spring-loaded internal deployment plate will be simulated. 
 #### Thermal
-4. The CubeSat shall utilize passive methods for temperature regulation and control of all on board components.
+5. The CubeSat shall utilize passive methods for temperature regulation and control of all on board components.
 > Verification/test: Simulate a steady environment of the orbit our CubeSat will encounter to initially validate the design is passively cold biased. Perform a steady state Thermal Vacuum test at these same levels to ensure the CubeSat is passively cold biased.
-5. The CubeSat shall employ and utilize known techniques and materials for temperature control from NASA SOA Small Spacecraft Technology 7.0 Thermal Control and CDS 2.2.12.
+6. The CubeSat shall employ and utilize known techniques and materials for temperature control from NASA SOA Small Spacecraft Technology 7.0 Thermal Control and CDS 2.2.12.
 > Verification/test: Verify and select only tested/approved aerospace grade materials and techniques from the following specifications. All selected materials shall be documented in a system wide BOM.
-6. The CubeSat shall maintain operating temperatures for all on board components including but not restricted to PCB’s, solar panels, transmitters, cameras, GPU, actuators, sensors, and batteries.
+7. The CubeSat shall maintain operating temperatures for all on board components including but not restricted to PCB’s, solar panels, transmitters, cameras, GPU, actuators, sensors, and batteries.
 > Verification/test: The system will first be simulated through all stages of the mission using Thermal Desktop to thermally validate the design. Transient and steady state TVAC tests at these same levels will then be completed to ensure all components stay within operating limits during the entire duration of the mission. These results will then be cross checked against our initial Thermal Desktop simulations to further validate the design.
 #### Coms/Ops
-7. Antenna deployment shall comply with CDS 2.4.4 and deploy at a minimum 30 minutes after dispenser ejection.
+8. Antenna deployment shall comply with CDS 2.4.4 and deploy at a minimum 30 minutes after dispenser ejection.
 > Verification/test: Antenna deployment will be verified across a variety of 3D printed models and flight units. A flight unit will be subjected to simulated mission operations to test the deployable under critical conditions. The precise control of the antenna’s deployment under these conditions will verify the deployable’s compliance with CDS 2.4.4.
-8. The CubeSat shall comply with CDS 2.3.8 and have at least three independent inhibits to prohibit the inadvertent release of any deployable structures.
+9. The CubeSat shall comply with CDS 2.3.8 and have at least three independent inhibits to prohibit the inadvertent release of any deployable structures.
 > Verification/test: Mission operations should be simulated to test redundancy of the inhibitory devices. A signal should be sent to operate the deployables with one of the independent inhibitory devices active to ensure no release is caused. This should be completed with each device to ensure their individual effectiveness. Finally a full scale test should be performed with all 3 inhibitory devices active. 
 #### Vibration
-9. The CubeSat shall undergo random vibration testing as defined specifically by the Launch Provider.
-> Verification/test: Random vibration testing will be performed through the use of an outside vendor. The CubeSat will be subjected to levels and duration as defined specifically by the Launch Provider. If these metrics are not provided, the testing environment and requirements shall be defined by the General Environmental Verification Standard (GEVS, GSFC-STD-7000A) instead. Random vibration testing ensures the safety of CubeSats, dispenser, and the primary launch vehicle payload.
+10. The CubeSat shall undergo random vibration testing as defined specifically by the Launch Provider.
+> Verification/test: Sinusoidal and random vibration testing will be performed through the use of an outside vendor. The CubeSat will be subjected to levels and duration as defined specifically by the Launch Provider. If these metrics are not provided, the testing environment and requirements shall be defined by the General Environmental Verification Standard (GEVS, GSFC-STD-7000A) instead. Random vibration testing ensures the safety of CubeSats, dispenser, and the primary launch vehicle payload.
 #### Off-gassing
-10. The CubeSat materials shall exhibit Total Mass Loss (TML) of less than or equal to 1.0% and a Collected Volatile Condensable Material (CVCM) of less than or equal to 0.1%.
-> Verification/test: A NASA-approved list of low out-gassing materials will be consulted during CubeSat construction to prevent contamination of other spacecraft during launch. Out-gassing rates will be measured during thermal vacuum testing with the thermal bakeout test. The thermal bakeout test shall measure the amount of mass desorbed and ensure that no deposits are settled on the spacecraft surface.
+11. The CubeSat materials shall exhibit Total Mass Loss (TML) of less than or equal to 1.0% and a Collected Volatile Condensable Material (CVCM) of less than or equal to 0.1%.
+> Verification/test: A NASA-approved list of low out-gassing materials (https://outgassing.nasa.gov/outgassing-data-table) will be consulted during CubeSat construction to prevent contamination of other spacecraft during launch. Thermal bake-out testing will likely not be required if all materials fall within the list or are coated with materials on the list. 
 
 ### Avionics
 #### Power
