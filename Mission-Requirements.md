@@ -144,15 +144,28 @@ HIL testing
 4. All software testing shall be performed in accordance to Software Development Standard for Space Systems (SMC-S-012, Software Development for Space Systems).
 
 
-#### Attitude Estimation Algorithm
-1. The estimator shall provide updates at a frequency required by the controller
-> Verification/test: Verify the estimator publishing frequency on simulation. 
+#### Attitude determination Algorithm
+1. Estimator shall be capable of processing data from sun, magnetometer, inertial sensor, earth sensor, and star tracker sources asynchronously and provide reliable estimates
+> Verification/test: Simulation set up with inputs from actual sensors. 
 
-2. The estimator shall localize with minimal error compared to ground truth on simulation.
-> Verification/test: Verify the estimator minimal error on simulation. 
+2. Attitude Estimator shall operate at frequency sufficient for accurate attitude control.
+> Verification/test: Integrate with attitude control and test on simulation 
 
-3. The estimator shall be able to determine its attitude with an accuracy suitable for CubeSat applications.
-> Verification/test: Verify on simulation. 
+3. Attitude estimator shall be capable of being calibrated with sensor noise model to precisely determine attitude.
+> Verification/test: Test on simulation with sensors integrated and compare with actual ground truth.
+
+4. Attitude estimator shall achieve precision within 3 standard deviations for all axis 
+>  Verification/test : Test on simulation and compare with ground truth 
+
+#### Orbit determination Algorithm
+1. Orbit Estimator shall use vision input and convert to ECI coordinate system 
+> Verification/test : Test on vision input and compare with ground truth in desired coordinate reference 
+
+2. Orbit estimator shall operate at frequency sufficient for taking vision updates and desired orbit determination 
+> Verification/test : Test on simulation integrated with vision input 
+
+3. Orbit estimator shall achieve precision within 3 standard deviations for all axis
+> Verification/test : Test on simulation and compare with ground truth
 
 
 ### Ops and Ground Station
