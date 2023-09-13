@@ -105,7 +105,7 @@ Verify in datasheet.
 Work with avionics team to conduct Sweep test for the component. Gradually change the temperature within the controlled environment to simulate the full range of operating temperatures that the magnetorquer will experience during its mission. This would include both high and low temperature extremes. Calculate the magnetic moment error by comparing the measured magnetic moment to the baseline measurement at the reference temperature.
 3. The magnetorquers shall be switched off when the magnetometer takes measurements.
 >Verification/test:
-HIL testing
+Flight software unit testing, HIL testing, Integration testing
 
 #### Attitude Control Algorithm
 1. The control algorithm shall stabilize tumbling within the predetermined, acceptable max duration(48 hours).
