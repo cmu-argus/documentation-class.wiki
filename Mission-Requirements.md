@@ -111,7 +111,7 @@ Flight software unit testing, HIL testing, Integration testing
 1. The control algorithm shall stabilize tumbling within the predetermined, acceptable max duration(48 hours).
 > Verification/test
 SIL testing: Evaluate in simulation for cubesat tumbling mode.
-HIL testing
+HIL testing: Attitude control experiments on a Helmholtz Cage based test bed
 2. The control algorithm shall be capable of controlling the cubesat to meet the mission Level 1 requirement of attaining residual angular velocity of at most 3 degrees/sec post detumbling and maintaining it throughout operation.
 > Verification/test
 SIL testing-Evaluate scenarios for all control modes and ensure that the control algorithm is able to meet the objectives.
