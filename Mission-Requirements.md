@@ -154,7 +154,7 @@ HIL testing
 3. Attitude estimator shall be capable of being calibrated with sensor noise model to precisely determine attitude.
 > Verification/test: Test on simulation with sensors integrated and compare with actual ground truth.
 
-4. Attitude estimator shall achieve precision within 3 standard deviations for all axis 
+4. Attitude estimator shall achieve accuracy within +-15 degrees for all axis over the mission duration 
 >  Verification/test : Test on simulation and compare with ground truth 
 
 #### Orbit determination Algorithm
