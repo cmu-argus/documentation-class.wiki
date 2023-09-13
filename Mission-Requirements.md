@@ -95,12 +95,13 @@
 > "Calculations show that the GCR dose rate varied from a low of 40 μGy/day during the last solar maximum (1989-1990) to high of 145 μGy/day during the current solar minimum (1995-1996)." (Gautam D. Badhwar. "The Radiation Environment in Low-Earth Orbit" Radiation Research, Vol. 148, No. 5, Supplement: Space Radiation Damage and Biodosimetry. https://www-jstor-org.cmu.idm.oclc.org/journal/radirese (Nov., 1997)) We can send our electronic parts to one of the radiation labs and check their tolerance.
 
 #### Simulation
+
 1. The simulator shall simulate the dynamics of 6 degrees of freedom (DOF) rigid body, which includes the translational orbital dynamics and the attitude dynamics, given an input set of dynamic parameters (mass, moment of inertia, orbital parameters) and allow forward propagation of trajectories in time.
 > Verification/test: The simulation results will be tested against existing off-the-shelf simulators. 
 2. The simulator shall be able to simulate perturbing forces affecting a rigid body in Low-Earth Orbit (LEO), which includes the Earth oblateness effects (J2), the atmospheric drag, the solar radiation pressure and Earth’s magnetic field , with high-fidelity (within some predefined accuracy).
 > Verification/test: The simulation results will be tested against existing off-the-shelf simulators. 
 3. The simulator shall provide parameterized sensor and actuator models replicating the actual on-board hardware behavior, including also the output of the vision system.
-Verification/Test: Real data samples will be collected from the sensors and actuators and will be used to calibrate the parameterized models.
+> Verification/Test: Real data samples will be collected from the sensors and actuators and will be used to calibrate the parameterized models.
 4. The simulator shall have the ability to conduct randomized simulations (Monte-Carlo) and perform sensitivity analysis over given test cases and save data in a predefined file format.
 > Verification/test: Perform unit and integration testing for all features.
 5. The simulator shall provide a well-defined software interface with minimal set-up for the estimation and control subsystem
