@@ -95,17 +95,19 @@
 > "Calculations show that the GCR dose rate varied from a low of 40 μGy/day during the last solar maximum (1989-1990) to high of 145 μGy/day during the current solar minimum (1995-1996)." (Gautam D. Badhwar. "The Radiation Environment in Low-Earth Orbit" Radiation Research, Vol. 148, No. 5, Supplement: Space Radiation Damage and Biodosimetry. https://www-jstor-org.cmu.idm.oclc.org/journal/radirese (Nov., 1997)) We can send our electronic parts to one of the radiation labs and check their tolerance.
 
 #### Simulation
-1. The simulator shall be capable of simulating perturbing forces affecting a rigid body in Low-Earth Orbit (LEO), which includes the Earth oblateness effects (J2), the atmospheric drag, the solar radiation pressure, the magnetic field of the earth, etc. within some customized accuracy
-> Verification/test: The simulation results will be tested against existing off-the-shelf simulators or real data samples from the real sensor and calibrated according to those data samples.
+1. The simulator shall simulate the dynamics of 6 degrees of freedom (DOF) rigid body, which includes the translational orbital dynamics and the attitude dynamics, given an input set of dynamic parameters (mass, moment of inertia, orbital parameters) and allow forward propagation of trajectories in time.
+> Verification/test: The simulation results will be tested against existing off-the-shelf simulators. 
+2. The simulator shall be able to simulate perturbing forces affecting a rigid body in Low-Earth Orbit (LEO), which includes the Earth oblateness effects (J2), the atmospheric drag, the solar radiation pressure and Earth’s magnetic field , with high-fidelity (within some predefined accuracy).
+> Verification/test: The simulation results will be tested against existing off-the-shelf simulators. 
+3. The simulator shall provide parameterized sensor and actuator models replicating the actual on-board hardware behavior, including also the output of the vision system.
+Verification/Test: Real data samples will be collected from the sensors and actuators and will be used to calibrate the parameterized models.
+4. The simulator shall have the ability to conduct randomized simulations (Monte-Carlo) and perform sensitivity analysis over given test cases and save data in a predefined file format.
+> Verification/test: Perform unit and integration testing for all features.
+5. The simulator shall provide a well-defined software interface with minimal set-up for the estimation and control subsystem
+> Verification/test: Perform unit testing.
+6. The simulator shall provide a visual interface displaying the model of the satellite under the effects of its dynamics. TBD
+Verification/test: Perform unit testing.
 
-2. The simulation shall have the ability to conduct randomized simulations (Monte-Carlo) and perform sensitivity analysis over given test cases.
-> Verification/test: See if the randomized results fit the expected behavior
-
-3. The simulation needs to let users choose different parameters such as the dynamics of a 6 DOF rigid-body, satellite parameters, and sensors with customized error models:
-> Verification/test: The simulation results will be tested against existing off-the-shelf simulators or real data samples from the real sensor and calibrated according to those data samples.
-
-4. The simulation needs to have some visual output for users to see and replicate the measurements given by the vision system:
-> Verification/test: unit testing
 
 #### Attitude Control Algorithm
 1. The control algorithm shall be capable of meeting the mission pointing requirements.
