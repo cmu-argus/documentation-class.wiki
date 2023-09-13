@@ -94,6 +94,14 @@
 6. System shall have inertial sensors with 3 orthogonal gyros and 3 orthogonal accelerometers with gyros of 0.15deg accuracy  and accelerometers of 3 mu g
 > Verification/test:     
 
+#### Actuators
+
+1. System shall have 3 magnetorquers having a dipole magnetic moment strength of minimum 0.5 Am^2.
+>Verification/test:
+
+2. The magnetic moment error of command value on each axis for operating temperature conditions shall be less than 5 %.
+>Verification/test:
+
 #### Simulation
 
 1. The simulator shall simulate the dynamics of 6 degrees of freedom (DOF) rigid body, which includes the translational orbital dynamics and the attitude dynamics, given an input set of dynamic parameters (mass, moment of inertia, orbital parameters) and allow forward propagation of trajectories in time.
