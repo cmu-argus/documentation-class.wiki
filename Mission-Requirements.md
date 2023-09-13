@@ -106,20 +106,19 @@
 >Verification/test:
 
 #### Attitude Control Algorithm
-1. The control algorithm shall be capable of meeting the mission pointing requirements.
+1. The control algorithm shall stabilize tumbling within the predetermined, acceptable max duration(48 hours).
+> Verification/test
+SIL testing: Evaluate in simulation for cubesat tumbling mode.
+HIL testing
+2. The control algorithm shall be capable of controlling the cubesat to meet the mission Level 1 requirement of attaining residual angular velocity of at most 3 degrees/sec post detumbling and maintaining it throughout operation.
 > Verification/test
 SIL testing-Evaluate scenarios for all control modes and ensure that the control algorithm is able to meet the objectives.
 HIL testing-Attitude control experiments on a Helmholtz Cage based test bed- a triaxial magnetic field simulator, housing a rotational stand with air bearing in its center. 
-2. The control algorithm shall have several attitude control modes with carefully designed mode transition strategies to ensure safe and stable satellite operation.
+3. The control algorithm shall have several control modes with carefully designed mode transition strategies to ensure safe and stable satellite operation.
 > Verification/test
 SIL testing-Evaluate multiple scenarios in simulation for control mode transitions and validate if the behavior is safe and stable.
 HIL testing- Attitude control experiments where different modes are created: detumbling control mode, pointing control mode. Validate the behavior of the system. Check for transient behaviors.
 Regression testing
-3. The control algorithm shall stabilize tumbling within the predetermined, acceptable max duration(Value TBD).
-> Verification/test
-SIL testing: Evaluate in simulation for cubesat tumbling mode.
-HIL testing
-4. All software testing shall be performed in accordance to Software Development Standard for Space Systems (SMC-S-012, Software Development for Space Systems).
 
 #### Simulation
 
