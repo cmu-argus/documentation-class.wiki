@@ -81,10 +81,11 @@
 > Verification/test: Testing the read/write capabilities of the non-volatile storage, recovery from data corruption, and ability to handle sudden power failures.
 8. The PCB shall include three inhibit switches for disconnecting power to the system so that satellite function does not interfere with launch comms.
 > Verification/test: Simulate test that ensures inhibit switches are only activated when released from the deployment tube.
+
 ### Simulation and GNC
 #### Sensors
 1. System shall have a vision subsystem which outputs position estimates in units of latitude / longitude along with a noise model
-> Verification/test: Using a simulation setup that contains test images for the vision subsystem along with ground truth values
+> Verification/test: Test vision subsystem on a simulation setup that contains test images and compare its performance with known ground truth values of the test images.
 2. System shall use combination of sensors to determine attitude and orbit  
 > Verification/test: 
 3. System shall have 3 orthogonal magnetometers, each with an accuracy range of 0.5deg to 3 deg, maximum bias less than 1000 nanoTesla and random noise variance less than 100 nanoTesla 
