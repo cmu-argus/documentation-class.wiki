@@ -83,18 +83,18 @@
 > Verification/test: Simulate test that ensures inhibit switches are only activated when released from the deployment tube.
 ### Simulation and GNC
 #### Sensors
-1. System shall have vision subsystem which outputs pose estimates and noise model
+1. System shall have a vision subsystem which outputs position estimates in units of latitude / longitude along with a noise model
+> Verification/test: Using a simulation setup that contains test images for the vision subsystem along with ground truth values
+2. System shall use combination of sensors to determine attitude and orbit  
 > Verification/test: 
-2. System shall use combination of sensors to determine attitude  and orbit  
-> Verification/test:  
-3. System shall have star tracker sensor with 8 arcsecond accuracy
-> Verification/test: 
-4. System shall have magnetometers with 0.5deg to 3 deg accuracy
-> Verification/test:  
-5. System shall have sun sensors with 0.1 deg accuracy
-> Verification/test:   
-6. System shall have inertial sensors with 3 orthogonal gyros and 3 orthogonal accelerometers with gyros of 0.15deg accuracy  and accelerometers of 3 mu g
-> Verification/test:     
+3. System shall have 3 orthogonal magnetometers, each with an accuracy range of 0.5deg to 3 deg, maximum bias less than 1000 nanoTesla and random noise variance less than 100 nanoTesla 
+> Verification/test:  Verification should be performed by the manufacturer and they should provide a certificate of verification. Review the details of the certificate to ensure it meets our requirements. 
+4. System shall have 3 orthogonal gyroscopes, each with bias instability < 0.006 deg/√s^3 and angular random walk (ARW) < 0.5 deg/√s
+> Verification/test:  Verification should be performed by the manufacturer and they should provide a certificate of verification. Review the details of the certificate to ensure it meets our requirements. 
+5. System shall have 3 orthogonal accelerometers, each with bias instability of 3 mu g and velocity random walk (VRW) of 0.02 m/s/√s
+> Verification/test:  Verification should be performed by the manufacturer and they should provide a certificate of verification. Review the details of the certificate to ensure it meets our requirements. 
+6. System shall have 6 sun sensors, with 1 sensor along each face with a 0.1 degree accuracy
+> Verification/test:  Verification should be performed by the manufacturer and they should provide a certificate of verification. Review the details of the certificate to ensure it meets our requirements. 
 
 #### Actuators
 
