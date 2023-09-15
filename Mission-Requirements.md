@@ -160,6 +160,11 @@ Regression testing
 3. Orbit estimator shall achieve precision within 3 standard deviations for all axis
 > Verification/test : Test on simulation and compare with ground truth
 
+####Flight Software
+1. System shall meet hard deadlines and compute requirements for individual subsystems
+2. System shall be fail safe during all stages and recover to stable state
+3. System shall be modularized to increase reusability and independent of each other
+
 
 ### Ops and Ground Station
 1.1 All RF transmissions will comply with CDS 2.4.2, following all US radio license agreements.
