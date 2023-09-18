@@ -57,6 +57,8 @@ A long-range, low data rate, and low power consumption scheme. LoRa PHY (physica
 
 * [ARRL Antenna Book 24th Ed. Chapter 17 - Antennas for Space Communications .pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12649922/Chapter.17.pdf)
 
+* [Antenna_Designs_for_CubeSats_A_Review.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12653737/Antenna_Designs_for_CubeSats_A_Review.pdf)
+
 
 # PyCubed Firmware/Software Quick Start Guides
 * [PyCubed Quick Start](https://pycubed.org/Software-Firmware-4c5671853de648d6adceedceaa088a81)
