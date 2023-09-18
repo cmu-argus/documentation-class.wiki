@@ -4,27 +4,27 @@ Folder for Ops Documentation
 # HAM Resources
 
 ## Technician Class Study Guides:
-[hamexam.org](https://hamexam.org/)
+* [hamexam.org](https://hamexam.org/)
 
-[hamstudy.org](https://hamstudy.org/tech2022)
+* [hamstudy.org](https://hamstudy.org/tech2022)
 
-[2018-no-nonsense-tech-study-guide-v1-1.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12507356/2018-no-nonsense-tech-study-guide-v1-1.pdf)
+* [2018-no-nonsense-tech-study-guide-v1-1.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12507356/2018-no-nonsense-tech-study-guide-v1-1.pdf)
 
 
 ## General Class Study Guides:
-[hamexam.org](https://hamexam.org/)
+* [hamexam.org](https://hamexam.org/)
 
-[hamstudy.org](https://hamstudy.org/general2023)
+* [hamstudy.org](https://hamstudy.org/general2023)
 
-[No Nonsense General Class Study   Guide.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12507357/No.Nonsense.General.Class.Study.Guide.pdf)
+* [No Nonsense General Class Study   Guide.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12507357/No.Nonsense.General.Class.Study.Guide.pdf)
 
 
 ## Extra Class Study Guides:
-[hamexam.org](https://hamexam.org/)
+* [hamexam.org](https://hamexam.org/)
 
-[hamstudy.org](https://hamstudy.org/extra2020)
+* [hamstudy.org](https://hamstudy.org/extra2020)
 
-[Extra Class Study Guide (Amazon)](https://www.amazon.com/2020-2024-Extra-Class-Gordon-West/dp/0945053975/ref=asc_df_0945053975/?tag=hyprod-20&linkCode=df0&hvadid=459549136475&hvpos=&hvnetw=g&hvrand=18184842471630383118&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9032904&hvtargid=pla-942479550366&psc=1)
+* [Extra Class Study Guide (Amazon)](https://www.amazon.com/2020-2024-Extra-Class-Gordon-West/dp/0945053975/ref=asc_df_0945053975/?tag=hyprod-20&linkCode=df0&hvadid=459549136475&hvpos=&hvnetw=g&hvrand=18184842471630383118&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9032904&hvtargid=pla-942479550366&psc=1)
 
 ## [HamStudy.org](hamstudy.org)
 Flash cards and practice exams sourced from up-to-date [question pools](http://www.arrl.org/question-pools) used in the exams.
@@ -38,9 +38,9 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 
 ## CMU HAM Activities:
 
-[Carnegie Tech Radio Club](https://www.andrew.cmu.edu/user/ar99/index.html)
+* [Carnegie Tech Radio Club](https://www.andrew.cmu.edu/user/ar99/index.html)
 
-[18-059: Introduction to Amateur Radio](https://courses.ece.cmu.edu/18059)
+* [18-059: Introduction to Amateur Radio](https://courses.ece.cmu.edu/18059)
 
 
 
@@ -55,7 +55,7 @@ A long-range, low data rate, and low power consumption scheme. LoRa PHY (physica
 # Resources
 * [LoRa PHY](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9348094)
 
-[Chapter 17.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12649922/Chapter.17.pdf)
+* [ARRL Antenna Book 24th Ed. Chapter 17 - Antennas for Space Communications .pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12649922/Chapter.17.pdf)
 
 
 # PyCubed Firmware/Software Quick Start Guides
