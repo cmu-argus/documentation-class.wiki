@@ -64,3 +64,5 @@ A long-range, low data rate, and low power consumption scheme. LoRa PHY (physica
 * [PyCubed Quick Start](https://pycubed.org/Software-Firmware-4c5671853de648d6adceedceaa088a81)
 
 # Datasheets
+
+* [RF97/97/98 LoRa Module](https://microchip.ua/wireless/RF96_97_98.pdf)
