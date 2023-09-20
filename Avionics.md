@@ -9,3 +9,6 @@
 * [v1.0](https://drive.google.com/file/d/1hSVBkrI0c50k_n09Np2XGdk6SjIWtvJE/view?usp=drive_link)
 ## Power Budget
 
+## Quad Charts
+* [Week 1 & Week 2](https://docs.google.com/presentation/d/1XaZRC1AU_O2vQ0vzzEPTXzLQkDsWvNySPut_18EOs0E/edit#slide=id.g27e323fade9_2_3)
+
