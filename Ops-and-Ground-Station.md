@@ -69,5 +69,6 @@ A long-range, low data rate, and low power consumption scheme. LoRa PHY (physica
 
 # Link Budget (WIP)
 [CMU 18873 CubeSat Link Budget v0.1.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12676916/CMU.18873.CubeSat.Link.Budget.v0.1.xlsx)
+
 [CMU 18873 CubeSat Link Budget v0.2.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12731223/CMU.18873.CubeSat.Link.Budget.v0.2.xlsx)
 
