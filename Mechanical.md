@@ -1,4 +1,4 @@
-**PC/104 Requirements**
+**PC/104 Requirements:**
 https://pc104.org/wp-content/uploads/2015/02/PC104_Spec_v2_6.pdf
 
 **Meeting Notes:**
