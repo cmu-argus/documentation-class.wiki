@@ -1,9 +1,11 @@
 ## CAD Models
 
+
 ## PC/104 Requirements
 *  https://pc104.org/wp-content/uploads/2015/02/PC104_Spec_v2_6.pdf
 
 ## Materials Spreadsheet
+*  https://docs.google.com/spreadsheets/d/1Wf1z6AXjLCpVeudnUQYf5rfn3fM-xeAlzlM5jO950TQ/edit#gid=0 
 
 ## Meeting Notes:
 * https://cmuspacecraft-inr4347.slack.com/files/U05Q9FGTH25/F05QJ89L17Y/mechanical_requirements_notes.docx
