@@ -43,16 +43,7 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 * [18-059: Introduction to Amateur Radio](https://courses.ece.cmu.edu/18059)
 
 
-
-# Communication Protocols
-
-## Some Helpful Backgrounds to Have
-* [Communication Layers - OSI Model](https://www.networkworld.com/article/3239677/the-osi-model-explained-and-how-to-easily-remember-its-7-layers.html)
-
-## LoRa (long-range)
-A long-range, low data rate, and low power consumption scheme. LoRa PHY (physical layer) implements the technique which is a combination of CSS (chirp spread spectrum) and FSK (frequency shift keying). LoRa is expected to have high link budget (~150db).
-
-# Resources
+# Project Resources
 * [LoRa PHY](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9348094)
 
 * [ARRL Antenna Book 24th Ed. Chapter 17 - Antennas for Space Communications .pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12649922/Chapter.17.pdf)
@@ -62,6 +53,16 @@ A long-range, low data rate, and low power consumption scheme. LoRa PHY (physica
 
 # PyCubed Firmware/Software Quick Start Guides
 * [PyCubed Quick Start](https://pycubed.org/Software-Firmware-4c5671853de648d6adceedceaa088a81)
+
+# Communication Protocols
+
+## Some Helpful Backgrounds to Have
+* [Communication Layers - OSI Model](https://www.networkworld.com/article/3239677/the-osi-model-explained-and-how-to-easily-remember-its-7-layers.html)
+
+## LoRa (long-range)
+A long-range, low data rate, and low power consumption scheme. LoRa PHY (physical layer) implements the technique which is a combination of CSS (chirp spread spectrum) and FSK (frequency shift keying). LoRa is expected to have high link budget (~150db).
+
+
 
 # Datasheets
 
