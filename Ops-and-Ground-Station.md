@@ -50,7 +50,7 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 
 * [Antenna_Designs_for_CubeSats_A_Review.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12653737/Antenna_Designs_for_CubeSats_A_Review.pdf)
 
-
+* [HopeRF Website (Lora Radio Module)](https://www.hoperf.com/modules/lora/RFM98P.html)
 
 
 # Communication Protocols
