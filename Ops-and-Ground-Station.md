@@ -48,6 +48,8 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 
 * [HopeRF Website (Lora Radio Module)](https://www.hoperf.com/modules/lora/RFM98P.html)
 
+* [ARRL 100th Space Communications Supplement](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12858771/Space.Communications.zip)
+
 * [ARRL Antenna Book 24th Ed. Chapter 17 - Antennas for Space Communications .pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12649922/Chapter.17.pdf)
 
 * [Antenna_Designs_for_CubeSats_A_Review.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12653737/Antenna_Designs_for_CubeSats_A_Review.pdf)
