@@ -51,8 +51,7 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 * [Antenna_Designs_for_CubeSats_A_Review.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12653737/Antenna_Designs_for_CubeSats_A_Review.pdf)
 
 
-# PyCubed Firmware/Software Quick Start Guides
-* [PyCubed Quick Start](https://pycubed.org/Software-Firmware-4c5671853de648d6adceedceaa088a81)
+
 
 # Communication Protocols
 
@@ -62,7 +61,8 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 ## LoRa (long-range)
 A long-range, low data rate, and low power consumption scheme. LoRa PHY (physical layer) implements the technique which is a combination of CSS (chirp spread spectrum) and FSK (frequency shift keying). LoRa is expected to have high link budget (~150db).
 
-
+## PyCubed Firmware/Software Quick Start Guides
+* [PyCubed Quick Start](https://pycubed.org/Software-Firmware-4c5671853de648d6adceedceaa088a81)
 
 # Datasheets
 
