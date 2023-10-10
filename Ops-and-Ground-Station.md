@@ -54,8 +54,25 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 
 * [Antenna_Designs_for_CubeSats_A_Review.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12653737/Antenna_Designs_for_CubeSats_A_Review.pdf)
 
+# Block Diagrams
+* [Comms Block Diagram v0.1.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12861280/Comms.Block.Diagram.v0.1.pdf)
 
 
+# Datasheets
+
+* [RFM98PW.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12861236/RFM98PW.pdf)
+
+* [Hope RF RF97/97/98 LoRa Module](https://microchip.ua/wireless/RF96_97_98.pdf)
+
+* [Semtech SX1276-7-8-9 Datasheet.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12858582/Semtech.SX1276-7-8-9.pdf)
+
+
+# Link Budget (WIP)
+[CMU 18873 CubeSat Link Budget v0.1.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12676916/CMU.18873.CubeSat.Link.Budget.v0.1.xlsx)
+
+[CMU 18873 CubeSat Link Budget v0.2.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12731223/CMU.18873.CubeSat.Link.Budget.v0.2.xlsx)
+
+[CMU 18873 CubeSat Link Budget v0.3.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12860093/CMU.18873.CubeSat.Link.Budget.v0.3.xlsx)
 
 # Communication Protocols
 
@@ -68,20 +85,8 @@ A long-range, low data rate, and low power consumption scheme. LoRa PHY (physica
 ## PyCubed Firmware/Software Quick Start Guides
 * [PyCubed Quick Start](https://pycubed.org/Software-Firmware-4c5671853de648d6adceedceaa088a81)
 
-# Datasheets
-
-* [RFM98PW.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12861236/RFM98PW.pdf)
-
-* [Hope RF RF97/97/98 LoRa Module](https://microchip.ua/wireless/RF96_97_98.pdf)
-
-* [Semtech SX1276-7-8-9 Datasheet.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12858582/Semtech.SX1276-7-8-9.pdf)
 
 
 
-# Link Budget (WIP)
-[CMU 18873 CubeSat Link Budget v0.1.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12676916/CMU.18873.CubeSat.Link.Budget.v0.1.xlsx)
 
-[CMU 18873 CubeSat Link Budget v0.2.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12731223/CMU.18873.CubeSat.Link.Budget.v0.2.xlsx)
-
-[CMU 18873 CubeSat Link Budget v0.3.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12860093/CMU.18873.CubeSat.Link.Budget.v0.3.xlsx)
 
