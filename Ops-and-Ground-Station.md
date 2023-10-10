@@ -67,6 +67,10 @@ A long-range, low data rate, and low power consumption scheme. LoRa PHY (physica
 
 * [RF97/97/98 LoRa Module](https://microchip.ua/wireless/RF96_97_98.pdf)
 
+* [Semtech SX1276-7-8-9 Datasheet.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12858582/Semtech.SX1276-7-8-9.pdf)
+
+
+
 # Link Budget (WIP)
 [CMU 18873 CubeSat Link Budget v0.1.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12676916/CMU.18873.CubeSat.Link.Budget.v0.1.xlsx)
 
