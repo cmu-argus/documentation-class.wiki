@@ -46,11 +46,13 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 # Project Resources
 * [LoRa PHY](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9348094)
 
+* [HopeRF Website (Lora Radio Module)](https://www.hoperf.com/modules/lora/RFM98P.html)
+
 * [ARRL Antenna Book 24th Ed. Chapter 17 - Antennas for Space Communications .pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12649922/Chapter.17.pdf)
 
 * [Antenna_Designs_for_CubeSats_A_Review.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12653737/Antenna_Designs_for_CubeSats_A_Review.pdf)
 
-* [HopeRF Website (Lora Radio Module)](https://www.hoperf.com/modules/lora/RFM98P.html)
+
 
 
 # Communication Protocols
