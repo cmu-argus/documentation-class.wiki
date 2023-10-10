@@ -24,6 +24,8 @@
 * https://ieeexplore.ieee.org/abstract/document/931726
 * https://www.mdpi.com/2076-3417/9/15/3110
 * https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control
+* https://ssdl.gatech.edu/sites/default/files/ssdl-files/papers/mastersProjects/TadankiA-8900.pdf
+* https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=1202&context=smallsat#:~:text=For%20instance%2C%20the%20typical%20Orbit,panel%20is%20about%202.1W).
 
 ## Additional References
 * https://tigersats.princeton.edu
