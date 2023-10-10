@@ -70,6 +70,8 @@ A long-range, low data rate, and low power consumption scheme. LoRa PHY (physica
 
 # Datasheets
 
+* [RFM98PW.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12861236/RFM98PW.pdf)
+
 * [Hope RF RF97/97/98 LoRa Module](https://microchip.ua/wireless/RF96_97_98.pdf)
 
 * [Semtech SX1276-7-8-9 Datasheet.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12858582/Semtech.SX1276-7-8-9.pdf)
