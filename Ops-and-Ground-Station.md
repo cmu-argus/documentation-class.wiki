@@ -55,6 +55,8 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 
 * [Antenna_Designs_for_CubeSats_A_Review.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12653737/Antenna_Designs_for_CubeSats_A_Review.pdf)
 
+<br>
+
 # Block Diagrams
 * [Comms Block Diagram v0.1.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12861280/Comms.Block.Diagram.v0.1.pdf)
 
