@@ -58,6 +58,7 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 # Block Diagrams
 * [Comms Block Diagram v0.1.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12861280/Comms.Block.Diagram.v0.1.pdf)
 
+<br>
 
 # Datasheets
 
@@ -67,6 +68,7 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 
 * [Semtech SX1276-7-8-9 Datasheet.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12858582/Semtech.SX1276-7-8-9.pdf)
 
+<br>
 
 # Link Budget (WIP)
 [CMU 18873 CubeSat Link Budget v0.1.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12676916/CMU.18873.CubeSat.Link.Budget.v0.1.xlsx)
@@ -74,6 +76,8 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 [CMU 18873 CubeSat Link Budget v0.2.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12731223/CMU.18873.CubeSat.Link.Budget.v0.2.xlsx)
 
 [CMU 18873 CubeSat Link Budget v0.3.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12860093/CMU.18873.CubeSat.Link.Budget.v0.3.xlsx)
+
+<br>
 
 # Communication Protocols
 
