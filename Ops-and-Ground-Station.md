@@ -73,11 +73,11 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 <br>
 
 # Link Budget (WIP)
-[CMU 18873 CubeSat Link Budget v0.1.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12676916/CMU.18873.CubeSat.Link.Budget.v0.1.xlsx)
+* [CMU 18873 CubeSat Link Budget v0.1.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12676916/CMU.18873.CubeSat.Link.Budget.v0.1.xlsx)
 
-[CMU 18873 CubeSat Link Budget v0.2.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12731223/CMU.18873.CubeSat.Link.Budget.v0.2.xlsx)
+* [CMU 18873 CubeSat Link Budget v0.2.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12731223/CMU.18873.CubeSat.Link.Budget.v0.2.xlsx)
 
-[CMU 18873 CubeSat Link Budget v0.3.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12860093/CMU.18873.CubeSat.Link.Budget.v0.3.xlsx)
+* [CMU 18873 CubeSat Link Budget v0.3.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12860093/CMU.18873.CubeSat.Link.Budget.v0.3.xlsx)
 
 <br>
 
