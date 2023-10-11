@@ -43,6 +43,8 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 * [18-059: Introduction to Amateur Radio](https://courses.ece.cmu.edu/18059)
 
 
+
+
 # Project Resources
 * [LoRa PHY](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9348094)
 
