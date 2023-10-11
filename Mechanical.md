@@ -4,6 +4,9 @@
 ## PC/104 Requirements
 *  https://pc104.org/wp-content/uploads/2015/02/PC104_Spec_v2_6.pdf
 
+## "keep out zones" for outer PCBs- DXF files
+*  https://drive.google.com/drive/folders/1g70OcMDFF7kVnMgyu0MUxmj26AXruc6C?usp=drive_link
+
 ## Materials Spreadsheet
 *  https://docs.google.com/spreadsheets/d/1Wf1z6AXjLCpVeudnUQYf5rfn3fM-xeAlzlM5jO950TQ/edit#gid=0 
 
