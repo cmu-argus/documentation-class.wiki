@@ -1,6 +1,3 @@
-Folder for Ops Documentation
-
-
 # HAM Resources
 
 ## Technician Class Study Guides:
