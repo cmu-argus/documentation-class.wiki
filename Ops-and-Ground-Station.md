@@ -76,6 +76,10 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 
 * [CMU 18873 CubeSat Link Budget v0.3.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12860093/CMU.18873.CubeSat.Link.Budget.v0.3.xlsx)
 
+* [CMU 18873 CubeSat Link Budget v0.5.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/13122302/CMU.18873.CubeSat.Link.Budget.v0.5.xlsx)
+
+
+
 <br>
 
 # Communication Protocols
