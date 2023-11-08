@@ -10,6 +10,10 @@
 ## Materials Spreadsheet
 *  https://docs.google.com/spreadsheets/d/1Wf1z6AXjLCpVeudnUQYf5rfn3fM-xeAlzlM5jO950TQ/edit#gid=0 
 
+## Cable Management
+*  https://docs.google.com/spreadsheets/d/1Wf1z6AXjLCpVeudnUQYf5rfn3fM-xeAlzlM5jO950TQ/edit?usp=sharing
+*  "ribbon cable notes" page
+
 ## Meeting Notes:
 * https://cmuspacecraft-inr4347.slack.com/files/U05Q9FGTH25/F05QJ89L17Y/mechanical_requirements_notes.docx
 * https://docs.google.com/presentation/d/1-Rf6YzJ29OCmS_Xlq6KS-pbrXnT4-tMIrZtLtqEDf_0/edit#slide=id.g27e176611c4_0_39
