@@ -71,9 +71,7 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 
 # Link Budget (WIP)
 
-* [CMU 18873 CubeSat Link Budget v0.5.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/13122302/CMU.18873.CubeSat.Link.Budget.v0.5.xlsx)
-
-
+* [CMU 18873 CubeSat Link Budget v0.7.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/13480777/CMU.18873.CubeSat.Link.Budget.v0.7.xlsx)
 
 <br>
 
