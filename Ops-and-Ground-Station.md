@@ -75,18 +75,15 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 
 <br>
 
-# Communication Protocols
+# Communications Specifications
 
-## Some Helpful Backgrounds to Have
-* [Communication Layers - OSI Model](https://www.networkworld.com/article/3239677/the-osi-model-explained-and-how-to-easily-remember-its-7-layers.html)
+[Argus-1 Communications Specification_v0.1.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/14066670/Argus-1.Communications.Specification_v0.1.pdf)
 
-## LoRa (long-range)
-A long-range, low data rate, and low power consumption scheme. LoRa PHY (physical layer) implements the technique which is a combination of CSS (chirp spread spectrum) and FSK (frequency shift keying). LoRa is expected to have high link budget (~150db).
+[Message and Signal Database](https://docs.google.com/spreadsheets/d/1v-xtOhOxqwrG-NQ7KOVAm7ohGBXzy-P4/edit?usp=sharing&ouid=103132815842967451437&rtpof=true&sd=true)
 
-## PyCubed Firmware/Software Quick Start Guides
-* [PyCubed Quick Start](https://pycubed.org/Software-Firmware-4c5671853de648d6adceedceaa088a81)
+[Communications State Machine](https://app.diagrams.net/#G1R8vLwFhjhGrVoD_65CIn3CwG0pAJ3z1Y)
 
-
+[Communications Sequences (based on state machines)](https://app.diagrams.net/#G1Gzp6nQSRVNiFkrx2wPLQuj6uH1bk6VnS)
 
 
 
