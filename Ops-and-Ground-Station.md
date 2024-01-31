@@ -55,7 +55,12 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 <br>
 
 # Block Diagrams
-* [Comms Block Diagram v0.1.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/12861280/Comms.Block.Diagram.v0.1.pdf)
+[Block Diagram - High Level.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/14106337/Block.Diagram.-.High.Level.pdf)
+
+[Block Diagram - Detailed.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/14106339/Block.Diagram.-.Detailed.pdf)
+
+[Block Diagram - Radio Power Path.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/14106341/Block.Diagram.-.Radio.Power.Path.pdf)
+
 
 <br>
 
