@@ -50,11 +50,11 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 <br>
 
 # Block Diagrams
-[Block Diagram - High Level.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/14106337/Block.Diagram.-.High.Level.pdf)
+* [Block Diagram - High Level.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/14106337/Block.Diagram.-.High.Level.pdf)
 
-[Block Diagram - Detailed.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/14106339/Block.Diagram.-.Detailed.pdf)
+* [Block Diagram - Detailed.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/14106339/Block.Diagram.-.Detailed.pdf)
 
-[Block Diagram - Radio Power Path.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/14106341/Block.Diagram.-.Radio.Power.Path.pdf)
+* [Block Diagram - Radio Power Path.pdf](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/14106341/Block.Diagram.-.Radio.Power.Path.pdf)
 
 
 <br>
@@ -90,6 +90,6 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 
 # Schedule and Milestones
 
-[Argus Milestones.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/14128110/Argus.Milestones.xlsx)
+* [Argus Milestones.xlsx](https://github.com/cmu-spacecraft-design-build-fly-2023/documentation/files/14128110/Argus.Milestones.xlsx)
 
 
