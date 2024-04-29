@@ -85,6 +85,8 @@ Schedule a session to take the exam online: [https://hamstudy.org/sessions/remot
 
 [Communications Sequences (based on state machines)](https://app.diagrams.net/#G1Gzp6nQSRVNiFkrx2wPLQuj6uH1bk6VnS)
 
+# Antenna Patterns
+[Anechoic chamber documentation & measurement of assembled satellite (except outer panels) at 915 MHz](https://github.com/cmu-spacecraft-design-build-fly-2023/anechoic-chamber)
 
 <br>
 
