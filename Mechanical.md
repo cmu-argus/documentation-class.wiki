@@ -1,5 +1,5 @@
 ## CAD Models
-* Please refer to the Argus- 1 Fusion 360 for all CAD models and the most up to date designs
+* Please refer to the Argus- 1 Fusion 360 for all CAD models and the most up to date designs: https://mycmu105.autodesk360.com/g/projects/20230906670050406/data/dXJuOmFkc2sud2lwcHJvZDpmcy5mb2xkZXI6Y28uRXVoTG0xWFNRbENueldLUTR1TnJJZw
 
 ## PC/104 Requirements
 *  https://pc104.org/wp-content/uploads/2015/02/PC104_Spec_v2_6.pdf
