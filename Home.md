@@ -1,3 +1,3 @@
-Welcome to the documentation wiki!
+Welcome to the class documentation wiki!
 
-(OUTDATED for months - will be updated soon)
+(OUTDATED for months)
